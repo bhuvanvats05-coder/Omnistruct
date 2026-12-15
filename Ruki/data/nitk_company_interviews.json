@@ -1,0 +1,609 @@
+[
+  {
+    "company": "Microsoft",
+    "role": "SDE-1 / Summer Intern",
+    "campus": "NIT Surathkal",
+    "batch": 2024,
+    "eligibility": "CSE, IT, ECE, EEE (CGPA >= 7.5, no active backlogs)",
+    "hiring_process": [
+      {
+        "round_name": "Round 1: Online Assessment (OA)",
+        "platform": "Mettle / Codility",
+        "format": "3 Questions, 90 mins (or 2 DSA + 20 CS MCQs)",
+        "topics": [
+          "Array Manipulation & Hashing",
+          "Binary Trees / Graph BFS",
+          "Time & Space Complexity analysis"
+        ]
+      },
+      {
+        "round_name": "Round 2: Technical Interview 1",
+        "duration_mins": 45,
+        "format": "1:1 Live Coding & OOP Design",
+        "topics": [
+          "Binary Tree lowest common ancestor or Boundary Traversal",
+          "Low-Level Design (Parking Lot or Elevator System)",
+          "Object-Oriented Design principles (SOLID)"
+        ]
+      },
+      {
+        "round_name": "Round 3: Technical Interview 2 + CS Fundamentals",
+        "duration_mins": 60,
+        "format": "System & OS Deep Dive + Problem Solving",
+        "topics": [
+          "LRU Cache implementation with eviction policy",
+          "Virtual Memory, Paging, Deadlock detection conditions",
+          "Indexing in MySQL vs NoSQL B-Trees"
+        ]
+      },
+      {
+        "round_name": "Round 4: Director / AA (As Appropriate) Round",
+        "duration_mins": 30,
+        "format": "Culture, Past Projects, Conflict Resolution",
+        "topics": [
+          "Resume deep dive",
+          "Why Microsoft?",
+          "Tell me about a time your project crashed in production"
+        ]
+      },
+      {
+        "round_name": "PPO / Interview Process (Reported by Nikhil Kottoli)",
+        "platform": "IRIS Gyan Debrief",
+        "format": "I was offered a PPO, so I will instead describe the exit interview process at microsoft\nAt Microsoft, interns typically have an exit interview during their last week, or sometimes even after the internship has ended, in an online format.\nThe process ...",
+        "topics": [
+          "DSA",
+          "Domain Knowledge",
+          "System Design"
+        ]
+      },
+      {
+        "round_name": "PPO / Interview Process (Reported by Jovita Paul)",
+        "platform": "IRIS Gyan Debrief",
+        "format": "I had one round of interview the questions were mostly based on my resume, project done during internship.",
+        "topics": [
+          "DSA",
+          "Domain Knowledge",
+          "System Design"
+        ]
+      },
+      {
+        "round_name": "PPO / Interview Process (Reported by Annabathula Bhavya Sri)",
+        "platform": "IRIS Gyan Debrief",
+        "format": "Microsoft usually conducts an exit interview after the internship ends. I had two rounds. The number of rounds varies from person to person (usually 1-2). In my first round, I was asked about my internship project and a DSA question. In the second ro...",
+        "topics": [
+          "DSA",
+          "Domain Knowledge",
+          "System Design"
+        ]
+      }
+    ],
+    "actual_questions": [
+      {
+        "round": "Technical 1",
+        "question": "Given the root of a binary tree, serialize it to a string and deserialize it back to the original tree structure. Optimize for minimal memory overhead.",
+        "difficulty": "Hard",
+        "senior_tip": "Use level order traversal with a delimiter like '#' for null nodes. Microsoft interviewers check if you properly handle negative node values and memory leaks."
+      },
+      {
+        "round": "Technical 1",
+        "question": "Design a Rate Limiter for an API gateway using Token Bucket or Leaky Bucket algorithm. Code the class structure with thread-safety.",
+        "difficulty": "Medium",
+        "senior_tip": "Be sure to mention synchronized blocks or atomic variables (AtomicInteger in Java / std::atomic in C++) for concurrency."
+      },
+      {
+        "round": "Technical 2",
+        "question": "Implement an LRU Cache with get(key) and put(key, value) in O(1) time complexity.",
+        "difficulty": "Medium",
+        "senior_tip": "They asked this directly on Microsoft Teams using Codility. Use a Doubly Linked List + Hash Map. Write clean method names (removeNode, addToFront)."
+      },
+      {
+        "round": "CS Fundamentals",
+        "question": "Explain how OS handles a Page Fault from the hardware trap up to disk fetch and page table update.",
+        "difficulty": "Medium",
+        "senior_tip": "Diagram the sequence step by step: CPU check, TLB miss, page table valid bit = 0, trap to OS kernel, swap space disk I/O, frame allocation, restart instruction."
+      },
+      {
+        "round": "IRIS On-Campus Debrief",
+        "question": "I was offered a PPO, so I will instead describe the exit interview process at microsoft\nAt Microsoft, interns typically have an exit interview during their last week, or sometimes even after the internship has ended, in an online format.\nThe process can include up to one DSA roun...",
+        "difficulty": "Medium",
+        "senior_tip": "Nikhil Kottoli (Computer Science and Engineering, Batch '2026): Although the exit interview is part of the process, if you perform well during your internship, they generally don\u2019t mind if you\u2019re unable to solve a few DSA questions.\nFor me, almost half of the exit"
+      },
+      {
+        "round": "IRIS On-Campus Debrief",
+        "question": "I had one round of interview the questions were mostly based on my resume, project done during internship.",
+        "difficulty": "Medium",
+        "senior_tip": "Jovita Paul (Computer Science and Engineering, Batch '2026): Things mostly depend on your team and their requirements"
+      },
+      {
+        "round": "IRIS On-Campus Debrief",
+        "question": "Microsoft usually conducts an exit interview after the internship ends. I had two rounds. The number of rounds varies from person to person (usually 1-2). In my first round, I was asked about my internship project and a DSA question. In the second round, I was asked about the int...",
+        "difficulty": "Medium",
+        "senior_tip": "Annabathula Bhavya Sri (Computer Science and Engineering, Batch '2026): Microsoft conducts conversion interviews either after the internship or towards the end of it. They can ask anything, but the questions are mostly related to your project, DSA or sometimes your team-r"
+      }
+    ]
+  },
+  {
+    "company": "Amazon",
+    "role": "SDE-1",
+    "campus": "NIT Surathkal",
+    "batch": 2024,
+    "eligibility": "All B.Tech branches eligible (CGPA >= 7.0)",
+    "hiring_process": [
+      {
+        "round_name": "Round 1: Online Assessment",
+        "platform": "HackerRank",
+        "format": "2 Coding Questions + Work Style Assessment (Amazon LPs)",
+        "topics": [
+          "Arrays, PriorityQueue, Dynamic Programming",
+          "Behavioral Leadership Assessment"
+        ]
+      },
+      {
+        "round_name": "Round 2: Technical Interview 1 (Problem Solving + LP)",
+        "duration_mins": 60,
+        "format": "20 mins LP + 40 mins Live Coding",
+        "topics": [
+          "Rotten Oranges (Multi-source BFS)",
+          "Leadership Principle: Customer Obsession"
+        ]
+      },
+      {
+        "round_name": "Round 3: Technical Interview 2 (Data Structures + LP)",
+        "duration_mins": 60,
+        "format": "20 mins LP + 40 mins Live Coding",
+        "topics": [
+          "Word Break II or Course Schedule (Graph Cycle)",
+          "Leadership Principle: Deliver Results & Bias for Action"
+        ]
+      }
+    ],
+    "actual_questions": [
+      {
+        "round": "Technical 1",
+        "question": "Rotten Oranges: You are given an m x n grid where each cell can have an empty cell, fresh orange, or rotten orange. Return the minimum number of minutes that must elapse until no cell has a fresh orange. If impossible, return -1.",
+        "difficulty": "Medium",
+        "senior_tip": "Multi-source BFS using a queue initialized with all initially rotten oranges. Keep track of fresh count so you don't have to scan the matrix again at the end."
+      },
+      {
+        "round": "Technical 2",
+        "question": "Top K Frequent Words: Given an array of strings words and an integer k, return the k most frequent strings sorted by frequency and lexicographical order.",
+        "difficulty": "Medium",
+        "senior_tip": "Use a min-heap with custom comparator (freq ascending, alphabetical descending). Space O(N), Time O(N log K)."
+      },
+      {
+        "round": "Behavioral / LP",
+        "question": "Tell me about a time you had a tight deadline and had to make a trade-off between quality and speed.",
+        "difficulty": "Crucial",
+        "senior_tip": "Use the STAR format: Situation, Task, Action, Result. Emphasize how you communicated risks to your teammates and added automated tests afterward to repay technical debt."
+      }
+    ]
+  },
+  {
+    "company": "Oracle",
+    "role": "Server Technology SDE",
+    "campus": "NIT Surathkal",
+    "batch": 2024,
+    "eligibility": "CSE, IT, ECE, EEE, Mech, Chem (CGPA >= 7.5 or 8.0 depending on branch)",
+    "hiring_process": [
+      {
+        "round_name": "Round 1: OA",
+        "platform": "Oracle Assessment Platform",
+        "format": "DSA + Core CS MCQs (OS, DBMS, Computer Networks, C++ pointer tricky questions)",
+        "topics": [
+          "Pointer arithmetic in C++",
+          "Complex SQL joins and transactions",
+          "Graph/Tree coding"
+        ]
+      },
+      {
+        "round_name": "Round 2: Technical Interview",
+        "duration_mins": 50,
+        "format": "Deep Dive in OS & Database Internals + Coding",
+        "topics": [
+          "Concurrency & Multithreading",
+          "B-Tree vs Hash Indexing",
+          "Binary Tree Zigzag Traversal"
+        ]
+      }
+    ],
+    "actual_questions": [
+      {
+        "round": "Technical 1",
+        "question": "Explain how a B+ Tree index accelerates range queries (e.g., SELECT * WHERE age BETWEEN 20 AND 30) compared to a Hash Index.",
+        "difficulty": "Medium",
+        "senior_tip": "Highlight that leaf nodes in B+ Trees are linked sequentially as a doubly linked list, enabling sequential disk reads after one binary search."
+      },
+      {
+        "round": "Technical 1",
+        "question": "Implement a Thread-Safe Producer-Consumer Queue in C++ using std::mutex and std::condition_variable.",
+        "difficulty": "Medium-Hard",
+        "senior_tip": "Watch out for spurious wakeups! Always use `while (queue.empty()) cv.wait(lock);` instead of `if`."
+      }
+    ]
+  },
+  {
+    "company": "Google",
+    "role": "Software Engineer (SWE Intern / FTE)",
+    "campus": "NIT Surathkal",
+    "batch": 2024,
+    "eligibility": "All branches (CGPA >= 7.5)",
+    "hiring_process": [
+      {
+        "round_name": "Round 1: Google OA",
+        "platform": "HackerEarth",
+        "format": "2 Algorithmic Problems, 60 mins",
+        "topics": [
+          "Dynamic Programming with Binary Search",
+          "Tree DP / Graph Shortest Path"
+        ]
+      },
+      {
+        "round_name": "Round 2 & 3: Technical Phone / Google Meet Screens",
+        "duration_mins": 45,
+        "format": "Google Docs live code editing (no auto-complete)",
+        "topics": [
+          "Trie with Frequency Count",
+          "Sliding Window / Interval Merging with Corner Cases"
+        ]
+      }
+    ],
+    "actual_questions": [
+      {
+        "round": "Interview Screen",
+        "question": "Design an in-memory prefix search system (like search autocomplete) that returns the top 3 most frequently searched terms matching a given prefix in real-time.",
+        "difficulty": "Hard",
+        "senior_tip": "Trie structure where each node stores pointers to its children and a small pre-sorted list or heap of top 3 word IDs to avoid traversing the entire subtree upon query."
+      }
+    ]
+  },
+  {
+    "company": "NITK Recruiter",
+    "role": "SDE / Software Engineer",
+    "campus": "NIT Surathkal",
+    "batch": 2024,
+    "eligibility": "All eligible branches",
+    "hiring_process": [
+      {
+        "round_name": "Round 1: OA / Technical",
+        "platform": "HackerEarth / Codility / Online",
+        "format": "DSA & Core CS",
+        "topics": [
+          "Algorithms",
+          "Problem Solving"
+        ]
+      }
+    ],
+    "actual_questions": []
+  },
+  {
+    "company": "Eternal",
+    "role": "Placement / Intern",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Civil Engineering and related disciplines",
+    "hiring_process": [
+      {
+        "round_name": "Online Assessment / Rounds",
+        "platform": "Online / On-Campus",
+        "format": "Technical & Aptitude",
+        "topics": [
+          "DSA",
+          "Core Concepts"
+        ]
+      },
+      {
+        "round_name": "PPO / Interview Process (Reported by Priyanshu Kumar Rai)",
+        "platform": "IRIS Gyan Debrief",
+        "format": "Eternal came to campus around the 3rd week of July, and the complete process happened in a day (30th July).\nresume\u00a0I used.\n5-step selection process, started with filling the application on IRIS and an additional G-form, which contained details to be ...",
+        "topics": [
+          "DSA",
+          "Domain Knowledge",
+          "System Design"
+        ]
+      }
+    ],
+    "actual_questions": [
+      {
+        "round": "IRIS On-Campus Debrief",
+        "question": "Eternal came to campus around the 3rd week of July, and the complete process happened in a day (30th July).\nresume\u00a0I used.\n5-step selection process, started with filling the application on IRIS and an additional G-form, which contained details to be filled, like 10th and 12th per...",
+        "difficulty": "Medium",
+        "senior_tip": "Priyanshu Kumar Rai (Civil Engineering, Batch '2026): Nothing specific for this company. Honestly, for most tech placements, it all comes down to these four things:\n\n\nDSA\n\n\nCS fundamentals\n\n\nSystem Design\n\n\nResume\n\n\nSo focus on preparing these well."
+      }
+    ]
+  },
+  {
+    "company": "Jio Star",
+    "role": "Placement / Intern",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Civil Engineering and related disciplines",
+    "hiring_process": [
+      {
+        "round_name": "Online Assessment / Rounds",
+        "platform": "Online / On-Campus",
+        "format": "Technical & Aptitude",
+        "topics": [
+          "DSA",
+          "Core Concepts"
+        ]
+      }
+    ],
+    "actual_questions": []
+  },
+  {
+    "company": "o9 SOLUTIONS",
+    "role": "Placement / Intern",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Civil Engineering and related disciplines",
+    "hiring_process": [
+      {
+        "round_name": "Online Assessment / Rounds",
+        "platform": "Online / On-Campus",
+        "format": "Technical & Aptitude",
+        "topics": [
+          "DSA",
+          "Core Concepts"
+        ]
+      }
+    ],
+    "actual_questions": []
+  },
+  {
+    "company": "BlackBuck",
+    "role": "Placement / Intern",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Civil Engineering and related disciplines",
+    "hiring_process": [
+      {
+        "round_name": "Online Assessment / Rounds",
+        "platform": "Online / On-Campus",
+        "format": "Technical & Aptitude",
+        "topics": [
+          "DSA",
+          "Core Concepts"
+        ]
+      }
+    ],
+    "actual_questions": []
+  },
+  {
+    "company": "McDermott",
+    "role": "Placement / Intern",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Civil Engineering and related disciplines",
+    "hiring_process": [
+      {
+        "round_name": "Online Assessment / Rounds",
+        "platform": "Online / On-Campus",
+        "format": "Technical & Aptitude",
+        "topics": [
+          "DSA",
+          "Core Concepts"
+        ]
+      }
+    ],
+    "actual_questions": []
+  },
+  {
+    "company": "Tredence Analytics",
+    "role": "Placement / Intern",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Civil Engineering and related disciplines",
+    "hiring_process": [
+      {
+        "round_name": "Online Assessment / Rounds",
+        "platform": "Online / On-Campus",
+        "format": "Technical & Aptitude",
+        "topics": [
+          "DSA",
+          "Core Concepts"
+        ]
+      }
+    ],
+    "actual_questions": []
+  },
+  {
+    "company": "Arcadis",
+    "role": "Placement / Intern",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Civil Engineering and related disciplines",
+    "hiring_process": [
+      {
+        "round_name": "Online Assessment / Rounds",
+        "platform": "Online / On-Campus",
+        "format": "Technical & Aptitude",
+        "topics": [
+          "DSA",
+          "Core Concepts"
+        ]
+      }
+    ],
+    "actual_questions": []
+  },
+  {
+    "company": "ZS Associates",
+    "role": "Placement / Intern",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Civil Engineering and related disciplines",
+    "hiring_process": [
+      {
+        "round_name": "Online Assessment / Rounds",
+        "platform": "Online / On-Campus",
+        "format": "Technical & Aptitude",
+        "topics": [
+          "DSA",
+          "Core Concepts"
+        ]
+      }
+    ],
+    "actual_questions": []
+  },
+  {
+    "company": "Sprinklr",
+    "role": "SDE-1 (Gurgaon)",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Computer Science and Engineering and related branches",
+    "hiring_process": [
+      {
+        "round_name": "Selection Process (from IRIS Gyan)",
+        "platform": "On-Campus / PPO",
+        "format": "Refer: Internship Gyan\nTips for PPO:\nThe chances of getting a PPO largely depend on the amount of hard work you put in during your internship and the connections you build along the way.\nIt\u2019s very imp...",
+        "topics": [
+          "DSA",
+          "System Design",
+          "Core CS"
+        ]
+      }
+    ],
+    "actual_questions": [
+      {
+        "round": "IRIS On-Campus Debrief",
+        "question": "Refer: Internship Gyan\nTips for PPO:\nThe chances of getting a PPO largely depend on the amount of hard work you put in during your internship and the connections you build along the way.\nIt\u2019s very important to stay well connected with your mentors and managers throughout the inte...",
+        "difficulty": "Medium",
+        "senior_tip": "Sarth Santosh Shah (Computer Science and Engineering, Batch '2026): Sprinklr hires based on your profile , if u have good experience in ML then u will be assigned ML team. So its important to have expertise in one field as thats really what they are looking for.\u00a0\nThe "
+      }
+    ]
+  },
+  {
+    "company": "SIXT R&D",
+    "role": "SDE (Bangalore)",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Artificial Intelligence and related branches",
+    "hiring_process": [
+      {
+        "round_name": "Selection Process (from IRIS Gyan)",
+        "platform": "On-Campus / PPO",
+        "format": "The process started with a ppt\u00a0at 9AM, followed by an Online Assessment at 10 AM. The OA had 14 CS Fundamentals MCQs consisting of CN,OOP, and DBMS questions and\u00a02 medium-level DSA questions, with a t...",
+        "topics": [
+          "DSA",
+          "System Design",
+          "Core CS"
+        ]
+      }
+    ],
+    "actual_questions": [
+      {
+        "round": "IRIS On-Campus Debrief",
+        "question": "The process started with a ppt\u00a0at 9AM, followed by an Online Assessment at 10 AM. The OA had 14 CS Fundamentals MCQs consisting of CN,OOP, and DBMS questions and\u00a02 medium-level DSA questions, with a total duration of 1.5 hours. 12 students were shortlisted for the interviews on t...",
+        "difficulty": "Medium",
+        "senior_tip": "Sawan Kumar Yadav (Artificial Intelligence, Batch '2026): They were more focused on DSA and Resume. so, you should know everything in your resume very well and should be able to explain every project listed."
+      }
+    ]
+  },
+  {
+    "company": "Nexthop.ai",
+    "role": "SDE (To be known)",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Information Technology and related branches",
+    "hiring_process": [
+      {
+        "round_name": "Selection Process (from IRIS Gyan)",
+        "platform": "On-Campus / PPO",
+        "format": "There were 3 rounds overall:\n\nOnline Assessment (OA)\nR1 \u2013 Technical Interview\nR2 \u2013 Technical Interview\n\nI got selected after clearing all three rounds. 7 candidates were shortlisted for R1, 4 were sho...",
+        "topics": [
+          "DSA",
+          "System Design",
+          "Core CS"
+        ]
+      }
+    ],
+    "actual_questions": [
+      {
+        "round": "IRIS On-Campus Debrief",
+        "question": "There were 3 rounds overall:\n\nOnline Assessment (OA)\nR1 \u2013 Technical Interview\nR2 \u2013 Technical Interview\n\nI got selected after clearing all three rounds. 7 candidates were shortlisted for R1, 4 were shortlisted for R2, and 3 candidates were finally selected.\n\n1st Round \u2014 Online Ass...",
+        "difficulty": "Medium",
+        "senior_tip": "Durga Sai Pavan Gangabattula (Information Technology, Batch '2026): Focus on implementation-based coding questions and practice solving problems from scratch.\n\nStrengthen Core CS concepts, especially OS, DBMS, OOPs, and Networking.\n\nKnow everything on your resume \u2014 be"
+      }
+    ]
+  },
+  {
+    "company": "DE Shaw",
+    "role": "Member Tech (SDE) (TBD (Hyderabad most likely))",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Electronics and Communication Engineering and related branches",
+    "hiring_process": [
+      {
+        "round_name": "Selection Process (from IRIS Gyan)",
+        "platform": "On-Campus / PPO",
+        "format": "Got PPO after summer internship.\n\u00a0\nThere are 2 main ways to get into deshaw as a fresher\n\nGet an summer internship and convert it into PPO\nGet an 6m internship either on campus or through codefest/qua...",
+        "topics": [
+          "DSA",
+          "System Design",
+          "Core CS"
+        ]
+      }
+    ],
+    "actual_questions": [
+      {
+        "round": "IRIS On-Campus Debrief",
+        "question": "Got PPO after summer internship.\n\u00a0\nThere are 2 main ways to get into deshaw as a fresher\n\nGet an summer internship and convert it into PPO\nGet an 6m internship either on campus or through codefest/quantfest and convert it into PPO",
+        "difficulty": "Medium",
+        "senior_tip": "Purav J Nayak (Electronics and Communication Engineering, Batch '2026): These advices aren't for this particular company only but general tips to get PPO and make most out of your internship in general\n\nTake ownership, show your mentor and manager you can work even withou"
+      }
+    ]
+  },
+  {
+    "company": "GEP Solutions",
+    "role": "SDE (Hyderabad)",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Computer Science and Engineering and related branches",
+    "hiring_process": [
+      {
+        "round_name": "Selection Process (from IRIS Gyan)",
+        "platform": "On-Campus / PPO",
+        "format": "Had got the PPO",
+        "topics": [
+          "DSA",
+          "System Design",
+          "Core CS"
+        ]
+      }
+    ],
+    "actual_questions": [
+      {
+        "round": "IRIS On-Campus Debrief",
+        "question": "Had got the PPO",
+        "difficulty": "Medium",
+        "senior_tip": "Sahil Mengji (Computer Science and Engineering, Batch '2026): High chances of getting PPO , unless and until you don't mess up or don't do work ."
+      }
+    ]
+  },
+  {
+    "company": "Harness.io",
+    "role": "SDE (Bangalore)",
+    "campus": "NIT Surathkal",
+    "batch": 2026,
+    "eligibility": "Open to Computer Science and Engineering and related branches",
+    "hiring_process": [
+      {
+        "round_name": "Selection Process (from IRIS Gyan)",
+        "platform": "On-Campus / PPO",
+        "format": "OAHands on AssignmentInterviews:Round1 and Round 2: I was asked one DSA Question + things from my resume (the things that I introduced myself with).\u00a0Round 3: This was a proper grill on the resume. Was...",
+        "topics": [
+          "DSA",
+          "System Design",
+          "Core CS"
+        ]
+      }
+    ],
+    "actual_questions": [
+      {
+        "round": "IRIS On-Campus Debrief",
+        "question": "OAHands on AssignmentInterviews:Round1 and Round 2: I was asked one DSA Question + things from my resume (the things that I introduced myself with).\u00a0Round 3: This was a proper grill on the resume. Was asked about my experience, a little bit on projects and some behavioural questi...",
+        "difficulty": "Medium",
+        "senior_tip": "Shanjiv A (Computer Science and Engineering, Batch '2026): I would say for harness, it kind of depends on the interviewer on what they would wanna question you. It also depends on how much you put out. For example, some were asked 2 DSA questions and very lit"
+      }
+    ]
+  }
+]

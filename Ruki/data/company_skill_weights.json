@@ -1,0 +1,304 @@
+{
+  "Microsoft": {
+    "company": "Microsoft",
+    "tier": "Tier-1 Tech",
+    "avg_ctc_lpa": 51.0,
+    "skill_weights": {
+      "mod_1": 0.85,
+      "mod_2": 0.90,
+      "mod_3": 0.95,
+      "mod_4": 0.85,
+      "mod_5": 0.80,
+      "mod_6": 0.85,
+      "mod_7": 0.95,
+      "mod_8": 0.90,
+      "mod_9": 0.90,
+      "mod_10": 0.90,
+      "mod_11": 0.85
+    },
+    "critical_skills": ["mod_3", "mod_7", "mod_8", "mod_9"],
+    "focus_areas": [
+      "Operating Systems (Virtual Memory, Page Replacement, Mutex/Semaphore Concurrency)",
+      "Binary Trees & BST (Serialization, Traversals, Lowest Common Ancestor)",
+      "DBMS Internals (ACID transactions, B-Tree Indexing, Concurrency Anomalies)",
+      "Clean Object-Oriented Design (SOLID principles, LLD of Parking Lot / Elevators)"
+    ],
+    "preferred_project_domains": [
+      "Operating Systems & Kernel Telemetry",
+      "Distributed Cloud Systems & Concurrency",
+      "Full-Stack Collaborative Systems (WebSockets/Concurrency)"
+    ],
+    "interview_breakdown": {
+      "rounds_count": 4,
+      "round_1": "Online Assessment: 2 LeetCode Mediums (Arrays/Strings + Trees) + 15 CS MCQ Questions",
+      "round_2": "Technical Interview 1: Tree Data Structures + In-Depth OOP Design Patterns",
+      "round_3": "Technical Interview 2: Operating Systems Concurrency + LRU Cache live coding",
+      "round_4": "AA / Techno-Managerial: Project Architecture Deep-Dive + Culture Fit"
+    },
+    "senior_advice": "Microsoft campus recruiters at NITK heavily penalize candidates who cannot explain OS virtual memory or DBMS concurrency even if they solve the DSA question. Prioritize OS and clean LLD."
+  },
+  "Google": {
+    "company": "Google",
+    "tier": "Tier-1 Tech",
+    "avg_ctc_lpa": 55.0,
+    "skill_weights": {
+      "mod_1": 0.90,
+      "mod_2": 0.95,
+      "mod_3": 0.95,
+      "mod_4": 0.98,
+      "mod_5": 0.98,
+      "mod_6": 0.85,
+      "mod_7": 0.85,
+      "mod_8": 0.75,
+      "mod_9": 0.80,
+      "mod_10": 0.95,
+      "mod_11": 0.90
+    },
+    "critical_skills": ["mod_4", "mod_5", "mod_2", "mod_3"],
+    "focus_areas": [
+      "Graph Algorithms (Shortest Paths, Topological Sort, Bipartite Matching, Flow)",
+      "Advanced Dynamic Programming (State Compression, Interval DP, Grid DP)",
+      "Algorithmic Correctness & Formal Invariant Proofs",
+      "High-Efficiency Systems Programming (C++/Java with zero allocation in hot paths)"
+    ],
+    "preferred_project_domains": [
+      "High-Throughput Networking & Kernel Packet Processing (eBPF)",
+      "Parallel Graph Analytics & Distributed Consensus (Raft)",
+      "Applied Deep Learning / Vision Optimization"
+    ],
+    "interview_breakdown": {
+      "rounds_count": 4,
+      "round_1": "Google OA: 2 Hard Algorithmic Problems (Graph traversal + Dynamic Programming)",
+      "round_2": "Technical Round 1: Graph algorithms with rigorous time/space complexity proofs",
+      "round_3": "Technical Round 2: 2D Dynamic Programming / Interval scheduling with follow-ups",
+      "round_4": "Googliness & Leadership: Handling ambiguity, code quality, and peer collaboration"
+    },
+    "senior_advice": "Google technical interviews require you to verbalize thought process before typing. They test edge cases rigorously. Master DFS/BFS and multidimensional DP."
+  },
+  "Amazon": {
+    "company": "Amazon",
+    "tier": "Tier-1 Tech",
+    "avg_ctc_lpa": 45.0,
+    "skill_weights": {
+      "mod_1": 0.85,
+      "mod_2": 0.90,
+      "mod_3": 0.90,
+      "mod_4": 0.85,
+      "mod_5": 0.80,
+      "mod_6": 0.92,
+      "mod_7": 0.80,
+      "mod_8": 0.85,
+      "mod_9": 0.98,
+      "mod_10": 0.90,
+      "mod_11": 0.95
+    },
+    "critical_skills": ["mod_9", "mod_6", "mod_2", "mod_11"],
+    "focus_areas": [
+      "Low-Level Design (LLD): Parking Lot, Amazon Locker, Chess Game, Ride Sharing",
+      "Design Patterns: Factory, Strategy, Observer, Singleton, Decorator",
+      "Amazon Leadership Principles (Customer Obsession, Ownership, Bias for Action, Dive Deep)",
+      "Scalable Microservices with Redis caching and REST APIs"
+    ],
+    "preferred_project_domains": [
+      "Fault-Tolerant Distributed Key-Value Store",
+      "Microservice Rate Limiter & Circuit Breaker",
+      "Full-Stack E-commerce or Logistics Engine"
+    ],
+    "interview_breakdown": {
+      "rounds_count": 4,
+      "round_1": "Amazon OA: 2 Coding Problems + Work Styles Assessment (LP Scenarios)",
+      "round_2": "Technical Round 1: Data Structures (Heaps / Sliding Window) + 2 LP behavioral stories",
+      "round_3": "Technical Round 2: Full Low-Level Design (LLD) with class diagrams and clean OOP code",
+      "round_4": "Bar Raiser: System architecture deep-dive + Intense LP cross-examination"
+    },
+    "senior_advice": "50% of the evaluation at Amazon is on the 16 Leadership Principles. Have 2 distinct real project stories prepared for every single principle using the STAR method."
+  },
+  "Oracle": {
+    "company": "Oracle",
+    "tier": "Tier-1 Tech",
+    "avg_ctc_lpa": 38.0,
+    "skill_weights": {
+      "mod_1": 0.85,
+      "mod_2": 0.85,
+      "mod_3": 0.85,
+      "mod_4": 0.80,
+      "mod_5": 0.75,
+      "mod_6": 0.80,
+      "mod_7": 0.92,
+      "mod_8": 0.98,
+      "mod_9": 0.85,
+      "mod_10": 0.85,
+      "mod_11": 0.80
+    },
+    "critical_skills": ["mod_8", "mod_7", "mod_1", "mod_9"],
+    "focus_areas": [
+      "DBMS Internals (B+ Trees, Write-Ahead Logging, Isolation Levels, Two-Phase Commit)",
+      "Advanced SQL & Query Optimization Plans",
+      "Operating Systems (Process Scheduling, Deadlock Prevention, Memory Management)",
+      "Java Collections & Memory Internals (Garbage Collection, JVM Heap/Stack)"
+    ],
+    "preferred_project_domains": [
+      "Storage Engines & Database Query Parsers",
+      "High-Performance Memory Allocators",
+      "Distributed Event Processing with Kafka"
+    ],
+    "interview_breakdown": {
+      "rounds_count": 4,
+      "round_1": "Oracle OA: CS Core MCQs (DBMS, OS, Networks) + 2 Coding Questions",
+      "round_2": "Technical Round 1: SQL queries with multi-table joins, subqueries, and indexing analysis",
+      "round_3": "Technical Round 2: OS scheduling algorithms, Paging vs Segmentation, Mutexes",
+      "round_4": "HR / Director Round: Resume projects verification + willingness to work on database cloud infrastructure"
+    },
+    "senior_advice": "Oracle takes DBMS and OS very seriously. Know the difference between clustered and non-clustered indexes, write complex SQL without GUI, and understand B+ Tree node splitting."
+  },
+  "DE Shaw": {
+    "company": "DE Shaw",
+    "tier": "Tier-1 Quantitative Tech",
+    "avg_ctc_lpa": 52.0,
+    "skill_weights": {
+      "mod_1": 0.95,
+      "mod_2": 0.95,
+      "mod_3": 0.95,
+      "mod_4": 0.95,
+      "mod_5": 0.98,
+      "mod_6": 0.85,
+      "mod_7": 0.92,
+      "mod_8": 0.85,
+      "mod_9": 0.90,
+      "mod_10": 0.98,
+      "mod_11": 0.90
+    },
+    "critical_skills": ["mod_5", "mod_4", "mod_1", "mod_7"],
+    "focus_areas": [
+      "Advanced Dynamic Programming & Combinatorics",
+      "Bit Manipulation & Micro-Optimizations",
+      "C++ Low-Latency Primitives & Hardware Cache Awareness",
+      "Complex Probability & Logical Puzzles"
+    ],
+    "preferred_project_domains": [
+      "High-Performance Lock-Free Allocator / Trading Engine",
+      "Parallel GPU Graph Analytics with CUDA",
+      "Distributed Raft Consensus Engine"
+    ],
+    "interview_breakdown": {
+      "rounds_count": 4,
+      "round_1": "DE Shaw OA: 3 Hard Algorithmic Problems + Quantitative Aptitude",
+      "round_2": "Coding Round 1: Dynamic Programming + Bitwise math with optimal space complexity",
+      "round_3": "Systems & Concurrency: Multi-threaded producer-consumer queues and memory fences",
+      "round_4": "Quantitative Round: Mathematical probability puzzles + Architecture discussion"
+    },
+    "senior_advice": "DE Shaw expects mathematically rigorous answers. Never accept O(N^2) if an O(N log N) or O(N) bitwise solution exists. Be comfortable with probability and pointer arithmetic."
+  },
+  "Sprinklr": {
+    "company": "Sprinklr",
+    "tier": "Tier-1 Tech",
+    "avg_ctc_lpa": 36.0,
+    "skill_weights": {
+      "mod_1": 0.90,
+      "mod_2": 0.92,
+      "mod_3": 0.90,
+      "mod_4": 0.92,
+      "mod_5": 0.95,
+      "mod_6": 0.90,
+      "mod_7": 0.80,
+      "mod_8": 0.85,
+      "mod_9": 0.90,
+      "mod_10": 0.95,
+      "mod_11": 0.85
+    },
+    "critical_skills": ["mod_5", "mod_4", "mod_9", "mod_10"],
+    "focus_areas": [
+      "Hard Dynamic Programming & Graph BFS/DFS",
+      "Rapid Coding Speed & Clean Implementation without Bugs",
+      "Real-time Distributed Event Streaming (Kafka/Redis)",
+      "Low-Level Design (LLD)"
+    ],
+    "preferred_project_domains": [
+      "Real-time Event Streaming & Anomaly Detection",
+      "Microservice Rate Limiter / Distributed Caching",
+      "Domain-Adaptive RAG / NLP Search Systems"
+    ],
+    "interview_breakdown": {
+      "rounds_count": 3,
+      "round_1": "Sprinklr OA: 3 Competitive Programming questions (Hard DP / Graph / Segment Tree)",
+      "round_2": "Technical Round 1: 2 Hard LeetCode questions solved live in 45 minutes",
+      "round_3": "Technical Round 2 + Design: Low-Level Design (LLD) + In-depth resume project verification"
+    },
+    "senior_advice": "Sprinklr has one of the hardest initial coding rounds. Speed is essential. You need to solve 2 hard problems in under an hour without compiler errors."
+  },
+  "Uber": {
+    "company": "Uber",
+    "tier": "Tier-1 Tech",
+    "avg_ctc_lpa": 48.0,
+    "skill_weights": {
+      "mod_1": 0.90,
+      "mod_2": 0.95,
+      "mod_3": 0.90,
+      "mod_4": 0.95,
+      "mod_5": 0.90,
+      "mod_6": 0.90,
+      "mod_7": 0.88,
+      "mod_8": 0.85,
+      "mod_9": 0.95,
+      "mod_10": 0.92,
+      "mod_11": 0.90
+    },
+    "critical_skills": ["mod_4", "mod_9", "mod_6", "mod_2"],
+    "focus_areas": [
+      "Graph Algorithms (Geospatial indexing, Dijkstra, Quadtrees/H3)",
+      "System Design & Low-Level Design (Real-time Ride Dispatching, Geo-fencing)",
+      "Concurrency & Distributed Consistency",
+      "Clean Modular Architecture"
+    ],
+    "preferred_project_domains": [
+      "Distributed Key-Value Engine with Raft",
+      "Real-Time Edge Object Tracking & Video Analytics",
+      "Microservices Rate Limiter & Circuit Breaker"
+    ],
+    "interview_breakdown": {
+      "rounds_count": 4,
+      "round_1": "Uber OA: 3 algorithmic questions on HackerRank",
+      "round_2": "Technical Round 1: Graph Traversal / Matrix BFS with follow-up optimizations",
+      "round_3": "Technical Round 2: LLD of Ride Matching or Elevator System with extensible design patterns",
+      "round_4": "Bar Raiser: System design tradeoffs and past project technical obstacles"
+    },
+    "senior_advice": "Uber loves graph and geo-spatial algorithms (Dijkstra, BFS, A* search) and clean LLD. Write modular code with interfaces and clear separation of concerns."
+  },
+  "Goldman Sachs": {
+    "company": "Goldman Sachs",
+    "tier": "Tier-1 Fintech",
+    "avg_ctc_lpa": 32.0,
+    "skill_weights": {
+      "mod_1": 0.90,
+      "mod_2": 0.90,
+      "mod_3": 0.90,
+      "mod_4": 0.85,
+      "mod_5": 0.85,
+      "mod_6": 0.85,
+      "mod_7": 0.85,
+      "mod_8": 0.90,
+      "mod_9": 0.85,
+      "mod_10": 0.90,
+      "mod_11": 0.92
+    },
+    "critical_skills": ["mod_2", "mod_8", "mod_11", "mod_1"],
+    "focus_areas": [
+      "Data Structures (Hash Maps, Two Pointers, Strings, Heaps)",
+      "Core Java & Memory Mechanics",
+      "DBMS SQL Queries & Financial Data Integrity",
+      "Mathematical Puzzles and Logical Aptitude"
+    ],
+    "preferred_project_domains": [
+      "Real-Time Event Processing & Streaming (Kafka/Flink)",
+      "Parallel Computing Engine / Financial Simulation",
+      "Zero-Trust Security & Cryptography"
+    ],
+    "interview_breakdown": {
+      "rounds_count": 3,
+      "round_1": "Goldman Sachs OA: 2 Coding + Math/Quant MCQs + CS Fundamentals",
+      "round_2": "Technical Round 1: Two Pointers / Hash Map optimization + Java collections internals",
+      "round_3": "Technical Round 2: SQL queries with aggregation + Puzzles + Behavioral"
+    },
+    "senior_advice": "Goldman Sachs tests CS fundamentals and mathematical reasoning equally. Prepare standard probability puzzles (Monty Hall, coin tosses) and clean Java/C++ implementations."
+  }
+}

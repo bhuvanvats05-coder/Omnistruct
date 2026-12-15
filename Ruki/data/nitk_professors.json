@@ -1,0 +1,286 @@
+[
+  {
+    "id": "prof-nitk-01",
+    "name": "Dr. Mohit P. Tahiliani",
+    "department": "Computer Science and Engineering",
+    "designation": "Associate Professor",
+    "office": "LHC-C 304, CSE Building",
+    "email": "tahiliani@nitk.edu.in",
+    "lab_name": "Wireless Information Networking Group (WiNG) & Systems Lab",
+    "research_areas": [
+      "Computer Networks",
+      "Linux Kernel Networking",
+      "eBPF & Packet Processing",
+      "Congestion Control (TCP BBR/CUBIC)",
+      "Edge Computing"
+    ],
+    "active_projects": [
+      {
+        "project_id": "proj-ebpf-01",
+        "title": "High-Throughput eBPF Observability & Kernel Packet Filtering",
+        "description": "Design and implement low-overhead eBPF programs in C and BCC/libbpf to track datacenter round-trip times, drop rates, and bufferbloat in real-time Linux kernels.",
+        "skills": ["C/C++", "Linux Kernel", "eBPF", "Operating Systems", "Networking"],
+        "target_companies": ["Google", "Microsoft", "Cisco", "Uber", "Sprinklr"],
+        "why_company_values_this": "Google and Microsoft systems teams heavily scrutinize kernel internals, socket programming, and low-latency C++ systems. An eBPF kernel project immediately proves advanced OS and networking competency beyond typical classroom projects.",
+        "deliverables": "Working eBPF bytecode kernel hook, userspace metrics collector, Grafana latency dashboard, and reproducible GitHub test harness.",
+        "prerequisites": "Proficiency in C, understanding of Linux process models and TCP/IP stack."
+      },
+      {
+        "project_id": "proj-tcp-02",
+        "title": "Adaptive TCP Congestion Control for Ultra-Low Latency RPCs",
+        "description": "Simulate and benchmark next-generation congestion control algorithms (BBRv3, DCTCP) under high-fanout datacenter micro-bursts using ns-3 and Linux netem.",
+        "skills": ["C++", "Python", "ns-3 Simulator", "Computer Networks", "Distributed Systems"],
+        "target_companies": ["Google", "Amazon", "Microsoft", "DE Shaw"],
+        "why_company_values_this": "Tier-1 cloud infrastructure providers like AWS and Google Cloud require deep knowledge of transport protocols for internal microservice RPC throughput.",
+        "deliverables": "ns-3 simulation suite, comparative throughput/latency analysis paper, and Linux patch."
+      }
+    ],
+    "contact_preference": "email_and_office",
+    "office_hours": "Tuesdays & Thursdays: 3:00 PM – 5:00 PM",
+    "pitch_guidance": "Mention your GitHub profile, your grade in Operating Systems/Networks, and which specific project track you want to build a prototype for."
+  },
+  {
+    "id": "prof-nitk-02",
+    "name": "Dr. B. R. Chandavarkar",
+    "department": "Computer Science and Engineering",
+    "designation": "Associate Professor",
+    "office": "LHC-C 212, CSE Building",
+    "email": "brc@nitk.edu.in",
+    "lab_name": "Distributed Systems & Cloud Computing Lab",
+    "research_areas": [
+      "Distributed Systems",
+      "Cloud Computing",
+      "Consensus Protocols (Raft / Paxos)",
+      "Fault Tolerance",
+      "Microservices Architecture"
+    ],
+    "active_projects": [
+      {
+        "project_id": "proj-raft-01",
+        "title": "Fault-Tolerant Distributed Key-Value Store with Raft Consensus",
+        "description": "Build an LSM-tree based distributed key-value storage engine in Go or C++ implementing the full Raft consensus algorithm with leader election, log replication, and dynamic cluster membership changes.",
+        "skills": ["Go", "C++", "Distributed Systems", "Concurrency", "Raft", "gRPC"],
+        "target_companies": ["Amazon", "Google", "Microsoft", "Uber", "DE Shaw"],
+        "why_company_values_this": "Amazon and Google technical interviewers probe distributed state machines, split-brain scenarios, and consensus trade-offs (CAP theorem). Building a working Raft engine is a gold-standard project that bags L4/SDE-1 interviews.",
+        "deliverables": "Clean Raft implementation passing Jepsen-style network partition tests, gRPC client SDK, and performance benchmarks.",
+        "prerequisites": "Solid understanding of multithreading, mutexes/channels, and client-server architecture."
+      },
+      {
+        "project_id": "proj-micro-02",
+        "title": "Decentralized Rate Limiter & Circuit Breaker for Microservices",
+        "description": "Implement an ultra-fast token-bucket and sliding-window rate limiter middleware with Redis cluster synchronization and Envoy proxy filter plugin.",
+        "skills": ["Java / Go", "Redis", "Docker", "System Design", "Microservices"],
+        "target_companies": ["Amazon", "Sprinklr", "Uber", "Oracle", "Jio Star"],
+        "why_company_values_this": "Tested in 90% of System Design and Low-Level Design (LLD) interview rounds at Amazon and Sprinklr.",
+        "deliverables": "Dockerized microservice framework, Envoy WASM plugin, and 100k RPS benchmark."
+      }
+    ],
+    "contact_preference": "email",
+    "office_hours": "Mondays & Wednesdays: 2:00 PM – 4:00 PM",
+    "pitch_guidance": "Demonstrate that you have written multi-threaded code or network socket applications. Bring your laptop with a running Go/C++ repo."
+  },
+  {
+    "id": "prof-nitk-03",
+    "name": "Dr. Sowmya Kamath S.",
+    "department": "Information Technology",
+    "designation": "Associate Professor",
+    "office": "IT Building, 2nd Floor, Room 208",
+    "email": "sowmyakamath@nitk.ac.in",
+    "lab_name": "Data Science & NLP Research Lab",
+    "research_areas": [
+      "Natural Language Processing (NLP)",
+      "Large Language Models (LLMs)",
+      "Information Extraction",
+      "Multimodal AI",
+      "Knowledge Graphs"
+    ],
+    "active_projects": [
+      {
+        "project_id": "proj-llm-01",
+        "title": "Domain-Adaptive RAG System with Semantic Knowledge Graphs",
+        "description": "Construct an end-to-end Retrieval-Augmented Generation (RAG) pipeline combining vector embeddings (Faiss/ChromaDB) with Neo4j entity graphs for multi-hop scientific reasoning.",
+        "skills": ["Python", "PyTorch", "Hugging Face", "Neo4j", "FastAPI", "Vector DBs"],
+        "target_companies": ["Google", "Microsoft", "Amazon", "Sprinklr", "Adobe"],
+        "why_company_values_this": "Modern AI engineering and Applied Scientist roles at Microsoft (Copilot) and Google expect deep knowledge of vector search indexing, context window optimization, and hybrid graph retrieval.",
+        "deliverables": "Evaluated RAG benchmark on TREC/PubMed datasets, REST API backend, and interactive UI.",
+        "prerequisites": "Python proficiency, experience with Transformers and PyTorch."
+      },
+      {
+        "project_id": "proj-agent-02",
+        "title": "Autonomous Tool-Using LLM Agent for Automated Code Verification",
+        "description": "Develop a multi-turn agent that generates, compiles, tests, and self-repairs code against competitive programming test cases using AST analysis.",
+        "skills": ["Python", "LangChain", "Static Analysis", "Docker", "Algorithms"],
+        "target_companies": ["Google", "Microsoft", "Atlassian", "DE Shaw"],
+        "why_company_values_this": "Demonstrates mastery of modern AI agent architectures and compiler/AST tools valued by developer tools teams.",
+        "deliverables": "Sandboxed agent container, benchmark on HumanEval dataset, GitHub repo."
+      }
+    ],
+    "contact_preference": "email",
+    "office_hours": "Wednesdays & Fridays: 3:30 PM – 5:30 PM",
+    "pitch_guidance": "Share your Hugging Face or GitHub profile, mention any ML coursework taken, and explain how you plan to evaluate model outputs objectively."
+  },
+  {
+    "id": "prof-nitk-04",
+    "name": "Dr. Jeny Rajan",
+    "department": "Computer Science and Engineering",
+    "designation": "Associate Professor",
+    "office": "LHC-C 316, CSE Building",
+    "email": "jenyrajan@nitk.edu.in",
+    "lab_name": "Computer Vision & Medical Image Analysis (CVMIA) Lab",
+    "research_areas": [
+      "Computer Vision",
+      "Deep Learning",
+      "Medical Image Processing",
+      "Object Detection & Segmentation",
+      "Edge AI"
+    ],
+    "active_projects": [
+      {
+        "project_id": "proj-vision-01",
+        "title": "Real-Time Edge Object Detection & Multi-Object Tracking Pipeline",
+        "description": "Develop and quantize high-speed YOLOv9 / RT-DETR models for embedded devices (NVIDIA Jetson, Raspberry Pi) using TensorRT and ONNX Runtime with zero-latency camera streams.",
+        "skills": ["Python", "PyTorch", "TensorRT", "C++", "OpenCV", "CUDA"],
+        "target_companies": ["Google", "Apple", "Qualcomm", "Uber", "Amazon"],
+        "why_company_values_this": "Computer Vision and autonomous systems teams require candidates who understand model compression, quantization, TensorRT acceleration, and memory-constrained inference.",
+        "deliverables": "Quantized INT8 model engine, real-time 60 FPS video tracking pipeline, latency benchmarks.",
+        "prerequisites": "Linear algebra, OpenCV basics, experience with PyTorch."
+      }
+    ],
+    "contact_preference": "email_and_office",
+    "office_hours": "Tuesdays: 2:00 PM – 4:00 PM",
+    "pitch_guidance": "Bring a laptop demonstrating you have trained a PyTorch model and know how to run inference with OpenCV."
+  },
+  {
+    "id": "prof-nitk-05",
+    "name": "Dr. Annappa",
+    "department": "Computer Science and Engineering",
+    "designation": "Professor & Head",
+    "office": "LHC-C 101, CSE Building",
+    "email": "annappa@nitk.ac.in",
+    "lab_name": "High Performance Computing & Big Data Analytics Lab",
+    "research_areas": [
+      "High Performance Computing (HPC)",
+      "Big Data Analytics",
+      "Distributed Stream Processing",
+      "Cloud Architectures",
+      "Parallel Computing (MPI / OpenMP / CUDA)"
+    ],
+    "active_projects": [
+      {
+        "project_id": "proj-hpc-01",
+        "title": "Ultra-Fast Parallel Graph Analytics Engine on GPUs with CUDA",
+        "description": "Implement parallel PageRank, Breadth-First Search, and Betweenness Centrality on massive billion-edge graphs using CUDA and OpenMP with unified memory management.",
+        "skills": ["C++", "CUDA", "OpenMP", "Graph Algorithms", "Memory Optimization"],
+        "target_companies": ["Google", "DE Shaw", "Oracle", "Goldman Sachs", "Microsoft"],
+        "why_company_values_this": "Quant trading firms (DE Shaw, Tower Research) and big tech data infrastructure teams value candidates with hardcore GPU/CUDA programming and memory alignment mastery.",
+        "deliverables": "CUDA graph benchmark suite outperforming baseline CPU implementations by 10x, published on GitHub.",
+        "prerequisites": "Advanced data structures (graphs), C++ pointers, familiarity with parallel hardware."
+      },
+      {
+        "project_id": "proj-stream-02",
+        "title": "Real-Time Event Processing & Anomaly Detection Pipeline with Kafka & Flink",
+        "description": "Architect a fault-tolerant stream processing pipeline processing 500,000 financial tick events per second with stateful sliding windows and exactly-once processing semantics.",
+        "skills": ["Java / Scala", "Apache Kafka", "Apache Flink", "Docker", "Distributed Systems"],
+        "target_companies": ["Goldman Sachs", "DE Shaw", "Oracle", "BlackBuck", "Amazon"],
+        "why_company_values_this": "Directly matches high-throughput messaging architectures tested in fintech and enterprise software interviews.",
+        "deliverables": "Fully containerized Kafka-Flink streaming cluster with automated chaos injection test scripts."
+      }
+    ],
+    "contact_preference": "email",
+    "office_hours": "Mondays & Thursdays: 4:00 PM – 5:30 PM",
+    "pitch_guidance": "Demonstrate strong C++ or Java foundation and write a concise email highlighting your willingness to work on high-workload benchmarks."
+  },
+  {
+    "id": "prof-nitk-06",
+    "name": "Dr. Geetha V.",
+    "department": "Information Technology",
+    "designation": "Associate Professor",
+    "office": "IT Building, 1st Floor, Room 114",
+    "email": "geethav@nitk.ac.in",
+    "lab_name": "Information Security & Cryptography Lab",
+    "research_areas": [
+      "Information Security",
+      "Zero-Trust Network Architecture",
+      "Applied Cryptography",
+      "Cloud Security",
+      "Blockchain & Smart Contracts"
+    ],
+    "active_projects": [
+      {
+        "project_id": "proj-sec-01",
+        "title": "Zero-Trust Microsegmentation & Mutual TLS Service Mesh Controller",
+        "description": "Build a lightweight Kubernetes service-mesh control plane enforcing mTLS identity verification, cryptographically signed JWT tokens, and fine-grained SPIFFE/SPIRE workload attestation.",
+        "skills": ["Go", "Kubernetes", "Cryptography", "Network Security", "Docker"],
+        "target_companies": ["Microsoft", "Cisco", "Amazon", "Oracle", "Goldman Sachs"],
+        "why_company_values_this": "Security is a top differentiator for cloud platform engineering roles at Microsoft Azure, AWS, and Cisco.",
+        "deliverables": "Custom Kubernetes admission webhook, mTLS proxy daemon, end-to-end security audit report.",
+        "prerequisites": "Networking fundamentals, understanding of public-key cryptography (RSA, ECC, PKI)."
+      }
+    ],
+    "contact_preference": "email",
+    "office_hours": "Tuesdays & Fridays: 2:30 PM – 4:30 PM",
+    "pitch_guidance": "Highlight your understanding of cryptography basics (hashes, signatures, certificates) and Linux network namespaces."
+  },
+  {
+    "id": "prof-nitk-07",
+    "name": "Dr. Basavaraj Talawar",
+    "department": "Computer Science and Engineering",
+    "designation": "Associate Professor",
+    "office": "LHC-C 209, CSE Building",
+    "email": "basavaraj@nitk.edu.in",
+    "lab_name": "Advanced Computer Architecture & Systems Research Lab",
+    "research_areas": [
+      "Computer Architecture",
+      "Memory Subsystems & Cache Coherence",
+      "Operating Systems Internals",
+      "Storage Systems & File Systems",
+      "Multicore Concurrency"
+    ],
+    "active_projects": [
+      {
+        "project_id": "proj-arch-01",
+        "title": "High-Performance Lock-Free Concurrent Memory Allocator",
+        "description": "Implement a user-space memory allocator (similar to jemalloc/tcmalloc) in C++ using lock-free thread-local cache pools, atomic CAS operations, and buddy allocation to prevent cache-line contention.",
+        "skills": ["C++", "Assembly / Atomicity", "Operating Systems", "Memory Management", "Concurrency"],
+        "target_companies": ["Microsoft", "Oracle", "Google", "Intel", "Qualcomm"],
+        "why_company_values_this": "Interviewers at Microsoft and Oracle grill candidates on virtual memory, paging, cache invalidation, and atomic primitives. This project provides irrefutable proof-of-work in core systems.",
+        "deliverables": "Benchmark comparing malloc/free throughput under 32 concurrent threads against glibc malloc, published on GitHub.",
+        "prerequisites": "Deep understanding of pointers, virtual address spaces, and hardware atomics."
+      }
+    ],
+    "contact_preference": "office",
+    "office_hours": "Wednesdays: 3:00 PM – 5:00 PM",
+    "pitch_guidance": "Visit office in person during hours with your OS course lab assignments and clear motivation for systems-level programming."
+  },
+  {
+    "id": "prof-nitk-08",
+    "name": "Dr. Anand Kumar M.",
+    "department": "Information Technology",
+    "designation": "Associate Professor",
+    "office": "IT Building, 2nd Floor, Room 215",
+    "email": "m_anandkumar@nitk.ac.in",
+    "lab_name": "Intelligent Systems & Information Retrieval Lab",
+    "research_areas": [
+      "Machine Learning",
+      "Recommendation Systems",
+      "Graph Neural Networks",
+      "Search & Ranking Algorithms",
+      "Big Data Analytics"
+    ],
+    "active_projects": [
+      {
+        "project_id": "proj-rec-01",
+        "title": "Two-Tower Deep Learning Recommender System with Approximate Nearest Neighbor Search",
+        "description": "Construct a large-scale recommendation pipeline using PyTorch Two-Tower embedding architectures combined with HNSW (Hierarchical Navigable Small World) vector search for sub-10ms user personalization.",
+        "skills": ["Python", "PyTorch", "Two-Tower Models", "Faiss", "System Design"],
+        "target_companies": ["Amazon", "Google", "Sprinklr", "Uber", "Jio Star"],
+        "why_company_values_this": "Amazon e-commerce and Google YouTube teams design recommendation architectures using exact two-tower embedding paradigms. This project tests both ML and large-scale retrieval.",
+        "deliverables": "Production-grade inference pipeline with offline NDCG evaluation and live FastAPI endpoints.",
+        "prerequisites": "PyTorch fundamentals, matrix factorization concepts, and REST API design."
+      }
+    ],
+    "contact_preference": "email",
+    "office_hours": "Thursdays: 2:00 PM – 4:00 PM",
+    "pitch_guidance": "Email with your ML project portfolio, Kaggle profile (if any), and specific interest in recommendation or search ranking."
+  }
+]

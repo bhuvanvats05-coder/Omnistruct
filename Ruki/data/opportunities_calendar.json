@@ -1,0 +1,54 @@
+[
+  {
+    "id": "opp-01",
+    "title": "Microsoft Summer Internship Drive 2025-2026",
+    "category": "On-Campus Internship",
+    "target_students": "3rd Year (Sem 5) - CSE, IT, ECE, EEE",
+    "stipend": "₹1,25,000 / month",
+    "opening_date": "2025-07-20",
+    "deadline_date": "2025-08-05",
+    "apply_link": "https://careers.microsoft.com",
+    "status": "Upcoming",
+    "what_actually_helps": "Revisit binary tree serialization, lowest common ancestor, and OS virtual memory paging. 90% of NITK students who cleared this practiced Striver's SDE Tree sheet.",
+    "matched_seniors": ["Arjun M. (Microsoft SDE-1, Batch '24)"]
+  },
+  {
+    "id": "opp-02",
+    "title": "Amazon SDE Summer Internship Drive",
+    "category": "On-Campus Internship",
+    "target_students": "3rd Year (Sem 5) - All B.Tech Branches",
+    "stipend": "₹1,10,000 / month",
+    "opening_date": "2025-08-10",
+    "deadline_date": "2025-08-25",
+    "apply_link": "https://amazon.jobs",
+    "status": "Upcoming",
+    "what_actually_helps": "Amazon's OA includes Work Style Assessment. Do not pick middle/neutral options; show strong bias for action and customer obsession.",
+    "matched_seniors": ["Pooja Hegde (Amazon SDE-1, Batch '24)"]
+  },
+  {
+    "id": "opp-03",
+    "title": "Smart India Hackathon (SIH) NITK Internal Selection",
+    "category": "Hackathon / Proof of Work",
+    "target_students": "1st, 2nd, 3rd Year - Any Branch",
+    "stipend": "Grand Prize ₹1,00,000 + Direct Resume Value",
+    "opening_date": "2025-09-01",
+    "deadline_date": "2025-09-18",
+    "apply_link": "https://sih.gov.in",
+    "status": "Upcoming",
+    "what_actually_helps": "Form a balanced team with at least 1 frontend, 1 backend, and 1 female team member (mandatory rule). Having a live prototype gives 3x higher marks in internal evaluation.",
+    "matched_seniors": ["Sneha Rao (Google SWE, SIH Finalist)"]
+  },
+  {
+    "id": "opp-04",
+    "title": "Oracle Server Technology FTE & 6-Month Intern Drive",
+    "category": "On-Campus Placement",
+    "target_students": "4th Year & 3rd Year - All Branches",
+    "stipend": "₹38 LPA FTE / ₹60,000 Intern",
+    "opening_date": "2025-08-15",
+    "deadline_date": "2025-08-30",
+    "apply_link": "https://oracle.com/careers",
+    "status": "Upcoming",
+    "what_actually_helps": "Brush up C++ pointer nuances (pointer to pointer, virtual table, memory layout) and advanced SQL nested subqueries.",
+    "matched_seniors": ["Karthik Shenoy (Oracle Server Tech, Batch '24)"]
+  }
+]

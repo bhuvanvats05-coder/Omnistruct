@@ -1,0 +1,10 @@
+railway.exe
+*.zip
+data extraction/
+__pycache__/
+.git
+.gitignore
+tests/
+.venv
+venv
+

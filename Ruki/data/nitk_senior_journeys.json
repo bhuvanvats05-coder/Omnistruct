@@ -1,0 +1,1198 @@
+[
+  {
+    "id": "sr-nitk-01",
+    "name": "Arjun M.",
+    "college": "NIT Surathkal",
+    "branch": "Computer Science and Engineering (CSE)",
+    "batch": 2024,
+    "placed_company": "Microsoft",
+    "role": "Software Development Engineer (SDE-1)",
+    "package_lpa": 51.0,
+    "cgpa": 8.92,
+    "linkedin_slug": "arjun-m-nitk",
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Arjun",
+    "verified_badge": true,
+    "quote": "Don't just grind 500 LeetCode problems blindly. Microsoft at NITK focused heavily on CS fundamentals (OS, DBMS concurrency) and clean OOP design in Round 2.",
+    "milestones": [
+      {
+        "semester": 1,
+        "stage": "1st Year - Sem 1",
+        "focus": "Basics & Fundamentals",
+        "tasks": [
+          "Learned C++ from Scratch",
+          "Basics of loops, pointers, memory",
+          "Built console Library Management system in C++"
+        ],
+        "leetcode_count": 20,
+        "gpa": 8.7
+      },
+      {
+        "semester": 2,
+        "stage": "1st Year - Sem 2",
+        "focus": "Data Structures Intro",
+        "tasks": [
+          "Arrays, Linked Lists, Stacks, Queues",
+          "Solved Striver SDE Sheet Day 1-6",
+          "Attended NITK Web Club workshops"
+        ],
+        "leetcode_count": 65,
+        "gpa": 8.8
+      },
+      {
+        "semester": 3,
+        "stage": "2nd Year - Sem 3",
+        "focus": "Algorithms & Web Dev Start",
+        "tasks": [
+          "Binary Trees, BST, Graphs, Recursion & Backtracking",
+          "Built full-stack Notes App (Node.js, Express, MongoDB)",
+          "Active participation in NITK HackerEarth campus contests"
+        ],
+        "leetcode_count": 160,
+        "gpa": 8.9
+      },
+      {
+        "semester": 4,
+        "stage": "2nd Year - Sem 4",
+        "focus": "Core CS & Major Project",
+        "tasks": [
+          "Operating Systems (Threads, Semaphores, Deadlocks)",
+          "DBMS (SQL, Normalization, ACID transactions)",
+          "Built CollabIDE (real-time code editor with WebSockets)",
+          "DP & Graph deep dive (Striver/NeetCode)"
+        ],
+        "leetcode_count": 280,
+        "gpa": 8.95
+      },
+      {
+        "semester": 5,
+        "stage": "3rd Year - Sem 5",
+        "focus": "Internship Season (Crucial)",
+        "tasks": [
+          "Cleared Microsoft On-Campus OA (2 DSA + MCQs)",
+          "Interview Round 1: Tree serialization + LLD of parking lot",
+          "Interview Round 2: OS virtual memory + LRU Cache implementation",
+          "Bagged Microsoft Summer Internship Offer"
+        ],
+        "leetcode_count": 340,
+        "gpa": 9.0
+      },
+      {
+        "semester": 6,
+        "stage": "3rd Year - Sem 6",
+        "focus": "Internship Prep & Advanced LLD",
+        "tasks": [
+          "System Design basics (Grokking System Design)",
+          "Docker, CI/CD basics for internship onboarding",
+          "Mentored 1st and 2nd years in NITK ACM Chapter"
+        ],
+        "leetcode_count": 380,
+        "gpa": 8.95
+      },
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "PPO Conversion",
+        "tasks": [
+          "Completed 2-month summer internship at Microsoft IDC Hyderabad",
+          "Converted Pre-Placement Offer (PPO) for full-time SDE-1"
+        ],
+        "leetcode_count": 410,
+        "gpa": 8.92
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "CollabIDE Realtime Editor",
+        "type": "github_repo",
+        "url": "https://github.com/arjun-nitk/collab-ide",
+        "stars": 34
+      },
+      {
+        "title": "Microsoft Summer Internship Offer Letter",
+        "type": "offer_letter",
+        "verification_tier": "network_verified"
+      },
+      {
+        "title": "LeetCode Knight Profile",
+        "type": "leetcode",
+        "rating": 1940,
+        "solved": 410
+      }
+    ],
+    "top_resources": [
+      {
+        "name": "Striver A2Z DSA Sheet",
+        "link": "https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/"
+      },
+      {
+        "name": "Operating System Concepts (Galvin) & Gate Smashers OS Playlist",
+        "link": "https://youtube.com"
+      },
+      {
+        "name": "NeetCode 150",
+        "link": "https://neetcode.io/practice"
+      }
+    ]
+  },
+  {
+    "id": "sr-nitk-02",
+    "name": "Pooja Hegde",
+    "college": "NIT Surathkal",
+    "branch": "Information Technology (IT)",
+    "batch": 2024,
+    "placed_company": "Amazon",
+    "role": "SDE-1",
+    "package_lpa": 45.0,
+    "cgpa": 8.45,
+    "linkedin_slug": "pooja-hegde-nitk",
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Pooja",
+    "verified_badge": true,
+    "quote": "Amazon's Leadership Principles (LPs) are not a formality at NITK on-campus interviews! Every technical round has 15-20 mins of LP questions. Prepare your STAR method stories in advance.",
+    "milestones": [
+      {
+        "semester": 3,
+        "stage": "2nd Year - Sem 3",
+        "focus": "C++ to Java Transition & DSA",
+        "tasks": [
+          "Java OOP fundamentals",
+          "LeetCode 75 blind sheet",
+          "Built E-Commerce Microservices backend using Spring Boot"
+        ],
+        "leetcode_count": 120,
+        "gpa": 8.4
+      },
+      {
+        "semester": 4,
+        "stage": "2nd Year - Sem 4",
+        "focus": "Amazon OA Pattern & Graph Algorithms",
+        "tasks": [
+          "Practiced Amazon OA frequent questions on LeetCode Discuss",
+          "Solved Top 50 BFS/DFS and Topological Sort questions",
+          "System Design primers: Caching, Load Balancing"
+        ],
+        "leetcode_count": 250,
+        "gpa": 8.5
+      },
+      {
+        "semester": 5,
+        "stage": "3rd Year - Sem 5",
+        "focus": "Amazon Internship Drive",
+        "tasks": [
+          "Cleared Amazon OA (2 Medium-Hard questions + Work Style Assessment)",
+          "Interview Round 1: Rotten Oranges + LP Customer Obsession",
+          "Interview Round 2: Word Break II + LP Deliver Results",
+          "Secured 6-month / Summer Intern"
+        ],
+        "leetcode_count": 310,
+        "gpa": 8.5
+      },
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "PPO Secured",
+        "tasks": [
+          "Converted PPO at Amazon Bangalore",
+          "Full-time SDE-1 offer accepted"
+        ],
+        "leetcode_count": 350,
+        "gpa": 8.45
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "Spring Boot Microservices Retail Engine",
+        "type": "github_repo",
+        "url": "https://github.com/pooja-nitk/retail-engine"
+      },
+      {
+        "title": "Amazon Offer Letter",
+        "type": "offer_letter",
+        "verification_tier": "network_verified"
+      },
+      {
+        "title": "LeetCode Profile",
+        "type": "leetcode",
+        "rating": 1825,
+        "solved": 350
+      }
+    ],
+    "top_resources": [
+      {
+        "name": "Amazon LP STAR Stories Preparation Guide",
+        "link": "https://amazon.jobs/principles"
+      },
+      {
+        "name": "NeetCode DSA Roadmap",
+        "link": "https://neetcode.io/roadmap"
+      }
+    ]
+  },
+  {
+    "id": "sr-nitk-03",
+    "name": "Karthik Shenoy",
+    "college": "NIT Surathkal",
+    "branch": "Mechanical Engineering (Non-circuital Branch Pivot)",
+    "batch": 2024,
+    "placed_company": "Oracle",
+    "role": "Server Tech SDE",
+    "package_lpa": 38.0,
+    "cgpa": 8.6,
+    "linkedin_slug": "karthik-shenoy-nitk",
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Karthik",
+    "verified_badge": true,
+    "quote": "Coming from Mechanical to SDE at NITK is 100% possible. Oracle allows non-circuital students if your CGPA is above 8.0 and you nail Core CS (OS, DBMS, SQL, C++) because their OA is very heavy on SQL and C++ pointers.",
+    "milestones": [
+      {
+        "semester": 2,
+        "stage": "1st Year - Sem 2",
+        "focus": "Decision to Pivot to Tech",
+        "tasks": [
+          "Decided to prepare for SDE alongside Mech coursework",
+          "Learned C and C++ syntax thoroughly"
+        ],
+        "leetcode_count": 30,
+        "gpa": 8.7
+      },
+      {
+        "semester": 3,
+        "stage": "2nd Year - Sem 3",
+        "focus": "DSA Basics + Balancing College Hours",
+        "tasks": [
+          "Dedicated 2.5 hours every evening after Mech labs to coding",
+          "Arrays, Linked Lists, Binary Search, Trees"
+        ],
+        "leetcode_count": 140,
+        "gpa": 8.65
+      },
+      {
+        "semester": 4,
+        "stage": "2nd Year - Sem 4",
+        "focus": "CS Subjects Self-Study (Crucial for Non-CS)",
+        "tasks": [
+          "Self-studied DBMS: SQL queries, indexing, joins",
+          "Self-studied OS: Paging, multithreading, mutex vs semaphores",
+          "Built High-Throughput HTTP Server in C++ with epoll"
+        ],
+        "leetcode_count": 230,
+        "gpa": 8.6
+      },
+      {
+        "semester": 5,
+        "stage": "3rd Year - Sem 5",
+        "focus": "Campus Placement Drive",
+        "tasks": [
+          "Shortlisted for Oracle Server Technology drive",
+          "Oracle OA: 1 Hard C++ Pointer MCQ section, 1 SQL test, 2 DSA questions",
+          "Interview: Multi-threaded producer-consumer, B+ Trees in DB engines",
+          "Secured Summer Internship -> Full Time SDE Offer"
+        ],
+        "leetcode_count": 310,
+        "gpa": 8.6
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "C++ High-Performance Asynchronous Web Server",
+        "type": "github_repo",
+        "url": "https://github.com/karthik-mech-nitk/cpp-server"
+      },
+      {
+        "title": "Oracle Server Tech Offer",
+        "type": "offer_letter",
+        "verification_tier": "network_verified"
+      },
+      {
+        "title": "LeetCode Profile",
+        "type": "leetcode",
+        "rating": 1860,
+        "solved": 310
+      }
+    ],
+    "top_resources": [
+      {
+        "name": "CS50 + Gate Smashers OS/DBMS Playlists",
+        "link": "https://youtube.com"
+      },
+      {
+        "name": "GeeksforGeeks C++ Pointers and Memory Management Guide",
+        "link": "https://geeksforgeeks.org"
+      }
+    ]
+  },
+  {
+    "id": "sr-nitk-04",
+    "name": "Sneha Rao",
+    "college": "NIT Surathkal",
+    "branch": "Electronics and Communication (ECE)",
+    "batch": 2024,
+    "placed_company": "Google",
+    "role": "Software Engineer (SWE)",
+    "package_lpa": 55.0,
+    "cgpa": 9.15,
+    "linkedin_slug": "sneha-rao-nitk",
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Sneha",
+    "verified_badge": true,
+    "quote": "For Google SWE, speed matters less than communicating trade-offs out loud. Never write code until you clarify inputs, corner cases (overflow, empty, null), and state the time/space complexity.",
+    "milestones": [
+      {
+        "semester": 3,
+        "stage": "2nd Year - Sem 3",
+        "focus": "Competitive Programming & Clean Code",
+        "tasks": [
+          "Codeforces Specialist (1450+ rating)",
+          "Graph theory, DP with bitmasks, Fenwick trees",
+          "Built Distributed Task Queue in Go"
+        ],
+        "leetcode_count": 280,
+        "gpa": 9.2
+      },
+      {
+        "semester": 5,
+        "stage": "3rd Year - Sem 5",
+        "focus": "Google STEP & SWE Intern",
+        "tasks": [
+          "Cleared Google OA (Kickstart style hard problems)",
+          "3 Technical Phone Screens: DP on trees, Trie autocomplete with frequency",
+          "Bagged Google Summer Internship Offer"
+        ],
+        "leetcode_count": 480,
+        "gpa": 9.15
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "Distributed Task Scheduler (Go)",
+        "type": "github_repo",
+        "url": "https://github.com/sneha-nitk/go-task-scheduler"
+      },
+      {
+        "title": "Google Offer Letter",
+        "type": "offer_letter",
+        "verification_tier": "network_verified"
+      },
+      {
+        "title": "LeetCode Guardian Profile",
+        "type": "leetcode",
+        "rating": 2180,
+        "solved": 510
+      }
+    ],
+    "top_resources": [
+      {
+        "name": "CP-Algorithms Handbook",
+        "link": "https://cp-algorithms.com"
+      },
+      {
+        "name": "USACO Guide",
+        "link": "https://usaco.guide"
+      }
+    ]
+  },
+  {
+    "id": "sr-nitk-05",
+    "name": "Priyanshu Kumar Rai",
+    "college": "NIT Surathkal",
+    "branch": "Civil Engineering",
+    "batch": 2026,
+    "placed_company": "Eternal",
+    "role": "Placed / SDE",
+    "package_lpa": 20.0,
+    "cgpa": 8.5,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=PriyanshuKumarRai",
+    "verified_badge": true,
+    "quote": "Verified placement experience at Eternal documented on IRIS NITK Gyan portal.",
+    "milestones": [
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Placement Season",
+        "tasks": [
+          "Cleared Eternal on-campus drive at NITK",
+          "Shared full debrief on IRIS Gyan"
+        ],
+        "leetcode_count": 200
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Gyan Placement Review (#14108)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ]
+  },
+  {
+    "id": "sr-nitk-06",
+    "name": "Piyush  Verma",
+    "college": "NIT Surathkal",
+    "branch": "Civil Engineering",
+    "batch": 2026,
+    "placed_company": "Jio Star",
+    "role": "Placed / SDE",
+    "package_lpa": 20.0,
+    "cgpa": 8.5,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=PiyushVerma",
+    "verified_badge": true,
+    "quote": "Verified placement experience at Jio Star documented on IRIS NITK Gyan portal.",
+    "milestones": [
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Placement Season",
+        "tasks": [
+          "Cleared Jio Star on-campus drive at NITK",
+          "Shared full debrief on IRIS Gyan"
+        ],
+        "leetcode_count": 200
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Gyan Placement Review (#14384)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ]
+  },
+  {
+    "id": "sr-nitk-07",
+    "name": "Rajana Sanjana",
+    "college": "NIT Surathkal",
+    "branch": "Civil Engineering",
+    "batch": 2026,
+    "placed_company": "o9 SOLUTIONS",
+    "role": "Placed / SDE",
+    "package_lpa": 20.0,
+    "cgpa": 8.5,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=RajanaSanjana",
+    "verified_badge": true,
+    "quote": "Verified placement experience at o9 SOLUTIONS documented on IRIS NITK Gyan portal.",
+    "milestones": [
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Placement Season",
+        "tasks": [
+          "Cleared o9 SOLUTIONS on-campus drive at NITK",
+          "Shared full debrief on IRIS Gyan"
+        ],
+        "leetcode_count": 200
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Gyan Placement Review (#14443)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ]
+  },
+  {
+    "id": "sr-nitk-08",
+    "name": "Manoj M",
+    "college": "NIT Surathkal",
+    "branch": "Civil Engineering",
+    "batch": 2026,
+    "placed_company": "BlackBuck",
+    "role": "Placed / SDE",
+    "package_lpa": 20.0,
+    "cgpa": 8.5,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=ManojM",
+    "verified_badge": true,
+    "quote": "Verified placement experience at BlackBuck documented on IRIS NITK Gyan portal.",
+    "milestones": [
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Placement Season",
+        "tasks": [
+          "Cleared BlackBuck on-campus drive at NITK",
+          "Shared full debrief on IRIS Gyan"
+        ],
+        "leetcode_count": 200
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Gyan Placement Review (#14447)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ]
+  },
+  {
+    "id": "sr-nitk-09",
+    "name": "Gajendra Kinodiya",
+    "college": "NIT Surathkal",
+    "branch": "Civil Engineering",
+    "batch": 2026,
+    "placed_company": "McDermott",
+    "role": "Placed / SDE",
+    "package_lpa": 20.0,
+    "cgpa": 8.5,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=GajendraKinodiya",
+    "verified_badge": true,
+    "quote": "Verified placement experience at McDermott documented on IRIS NITK Gyan portal.",
+    "milestones": [
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Placement Season",
+        "tasks": [
+          "Cleared McDermott on-campus drive at NITK",
+          "Shared full debrief on IRIS Gyan"
+        ],
+        "leetcode_count": 200
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Gyan Placement Review (#14451)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ]
+  },
+  {
+    "id": "sr-nitk-10",
+    "name": "Jha Saket Sunil",
+    "college": "NIT Surathkal",
+    "branch": "Civil Engineering",
+    "batch": 2026,
+    "placed_company": "Tredence Analytics",
+    "role": "Placed / SDE",
+    "package_lpa": 20.0,
+    "cgpa": 8.5,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=JhaSaketSunil",
+    "verified_badge": true,
+    "quote": "Verified placement experience at Tredence Analytics documented on IRIS NITK Gyan portal.",
+    "milestones": [
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Placement Season",
+        "tasks": [
+          "Cleared Tredence Analytics on-campus drive at NITK",
+          "Shared full debrief on IRIS Gyan"
+        ],
+        "leetcode_count": 200
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Gyan Placement Review (#14196)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ]
+  },
+  {
+    "id": "sr-nitk-11",
+    "name": "Aarshi Ranjay Sinha",
+    "college": "NIT Surathkal",
+    "branch": "Civil Engineering",
+    "batch": 2026,
+    "placed_company": "McDermott",
+    "role": "Placed / SDE",
+    "package_lpa": 20.0,
+    "cgpa": 8.5,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=AarshiRanjaySinha",
+    "verified_badge": true,
+    "quote": "Verified placement experience at McDermott documented on IRIS NITK Gyan portal.",
+    "milestones": [
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Placement Season",
+        "tasks": [
+          "Cleared McDermott on-campus drive at NITK",
+          "Shared full debrief on IRIS Gyan"
+        ],
+        "leetcode_count": 200
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Gyan Placement Review (#14455)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ]
+  },
+  {
+    "id": "sr-nitk-12",
+    "name": "Anagha A",
+    "college": "NIT Surathkal",
+    "branch": "Civil Engineering",
+    "batch": 2026,
+    "placed_company": "Arcadis",
+    "role": "Placed / SDE",
+    "package_lpa": 20.0,
+    "cgpa": 8.5,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=AnaghaA",
+    "verified_badge": true,
+    "quote": "Verified placement experience at Arcadis documented on IRIS NITK Gyan portal.",
+    "milestones": [
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Placement Season",
+        "tasks": [
+          "Cleared Arcadis on-campus drive at NITK",
+          "Shared full debrief on IRIS Gyan"
+        ],
+        "leetcode_count": 200
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Gyan Placement Review (#14457)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ]
+  },
+  {
+    "id": "sr-nitk-13",
+    "name": "Tamanna Appachu K",
+    "college": "NIT Surathkal",
+    "branch": "Civil Engineering",
+    "batch": 2026,
+    "placed_company": "Arcadis",
+    "role": "Placed / SDE",
+    "package_lpa": 20.0,
+    "cgpa": 8.5,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=TamannaAppachuK",
+    "verified_badge": true,
+    "quote": "Verified placement experience at Arcadis documented on IRIS NITK Gyan portal.",
+    "milestones": [
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Placement Season",
+        "tasks": [
+          "Cleared Arcadis on-campus drive at NITK",
+          "Shared full debrief on IRIS Gyan"
+        ],
+        "leetcode_count": 200
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Gyan Placement Review (#14464)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ]
+  },
+  {
+    "id": "sr-nitk-14",
+    "name": "Arhan A K",
+    "college": "NIT Surathkal",
+    "branch": "Civil Engineering",
+    "batch": 2026,
+    "placed_company": "ZS Associates",
+    "role": "Placed / SDE",
+    "package_lpa": 20.0,
+    "cgpa": 8.5,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=ArhanAK",
+    "verified_badge": true,
+    "quote": "Verified placement experience at ZS Associates documented on IRIS NITK Gyan portal.",
+    "milestones": [
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Placement Season",
+        "tasks": [
+          "Cleared ZS Associates on-campus drive at NITK",
+          "Shared full debrief on IRIS Gyan"
+        ],
+        "leetcode_count": 200
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Gyan Placement Review (#14465)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ]
+  },
+  {
+    "id": "sr-iris-15",
+    "name": "Sarth Santosh Shah",
+    "college": "NIT Surathkal",
+    "branch": "Computer Science and Engineering",
+    "batch": 2026,
+    "placed_company": "Sprinklr",
+    "role": "SDE-1",
+    "package_lpa": 35.0,
+    "cgpa": 8.7,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=SarthSantoshShah",
+    "verified_badge": true,
+    "quote": "Sprinklr hires based on your profile , if u have good experience in ML then u will be assigned ML team. So its important to have expertise in one field as thats really what they are looking for.\u00a0\nThe interviews for internship were also based on your ",
+    "milestones": [
+      {
+        "semester": 5,
+        "stage": "3rd Year - Sem 5",
+        "focus": "Preparation & Internship Drives",
+        "tasks": [
+          "refer internship gyan",
+          "Targeted Sprinklr on-campus"
+        ],
+        "leetcode_count": 220
+      },
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Offer Secured",
+        "tasks": [
+          "Selected at Sprinklr (Gurgaon)",
+          "Documented placement experience on IRIS Gyan"
+        ],
+        "leetcode_count": 320
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Verified Placement Record (Sprinklr)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ],
+    "top_resources": [
+      {
+        "name": "Striver's A2Z DSA Sheet",
+        "link": "https://takeuforward.org"
+      },
+      {
+        "name": "CSES Problem Set",
+        "link": "https://cses.fi/problemset/"
+      }
+    ]
+  },
+  {
+    "id": "sr-iris-16",
+    "name": "Sawan Kumar Yadav",
+    "college": "NIT Surathkal",
+    "branch": "Artificial Intelligence",
+    "batch": 2026,
+    "placed_company": "SIXT R&D",
+    "role": "SDE",
+    "package_lpa": 22.0,
+    "cgpa": 8.7,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=SawanKumarYadav",
+    "verified_badge": true,
+    "quote": "They were more focused on DSA and Resume. so, you should know everything in your resume very well and should be able to explain every project listed.",
+    "milestones": [
+      {
+        "semester": 5,
+        "stage": "3rd Year - Sem 5",
+        "focus": "Preparation & Internship Drives",
+        "tasks": [
+          "I completed Striver's A - Z sheet for DSA (You should do this before 3rd year starts).\nStudied OOPS and OS from Course in 2nd year. DBMS and CN I lear",
+          "Targeted SIXT R&D on-campus"
+        ],
+        "leetcode_count": 220
+      },
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Offer Secured",
+        "tasks": [
+          "Selected at SIXT R&D (Bangalore)",
+          "Documented placement experience on IRIS Gyan"
+        ],
+        "leetcode_count": 320
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Verified Placement Record (SIXT R&D)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ],
+    "top_resources": [
+      {
+        "name": "Striver's A2Z DSA Sheet",
+        "link": "https://takeuforward.org"
+      },
+      {
+        "name": "CSES Problem Set",
+        "link": "https://cses.fi/problemset/"
+      }
+    ]
+  },
+  {
+    "id": "sr-iris-17",
+    "name": "Nikhil Kottoli",
+    "college": "NIT Surathkal",
+    "branch": "Computer Science and Engineering",
+    "batch": 2026,
+    "placed_company": "Microsoft",
+    "role": "SDE",
+    "package_lpa": 35.0,
+    "cgpa": 8.7,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=NikhilKottoli",
+    "verified_badge": true,
+    "quote": "Although the exit interview is part of the process, if you perform well during your internship, they generally don\u2019t mind if you\u2019re unable to solve a few DSA questions.\nFor me, almost half of the exit interview was more of a general discussion \u2014 advi",
+    "milestones": [
+      {
+        "semester": 5,
+        "stage": "3rd Year - Sem 5",
+        "focus": "Preparation & Internship Drives",
+        "tasks": [
+          "I started preparing for DSA only during the last week of my internship because I was expecting a DSA round. I\u2019d suggest starting earlier rather than l",
+          "Targeted Microsoft on-campus"
+        ],
+        "leetcode_count": 220
+      },
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Offer Secured",
+        "tasks": [
+          "Selected at Microsoft (Hyderabad)",
+          "Documented placement experience on IRIS Gyan"
+        ],
+        "leetcode_count": 320
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Verified Placement Record (Microsoft)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ],
+    "top_resources": [
+      {
+        "name": "Striver's A2Z DSA Sheet",
+        "link": "https://takeuforward.org"
+      },
+      {
+        "name": "CSES Problem Set",
+        "link": "https://cses.fi/problemset/"
+      }
+    ]
+  },
+  {
+    "id": "sr-iris-18",
+    "name": "Durga Sai Pavan Gangabattula",
+    "college": "NIT Surathkal",
+    "branch": "Information Technology",
+    "batch": 2026,
+    "placed_company": "Nexthop.ai",
+    "role": "SDE",
+    "package_lpa": 22.0,
+    "cgpa": 8.7,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=DurgaSaiPavanGangabattula",
+    "verified_badge": true,
+    "quote": "Focus on implementation-based coding questions and practice solving problems from scratch.\n\nStrengthen Core CS concepts, especially OS, DBMS, OOPs, and Networking.\n\nKnow everything on your resume \u2014 be prepared to explain your projects, technical choi",
+    "milestones": [
+      {
+        "semester": 5,
+        "stage": "3rd Year - Sem 5",
+        "focus": "Preparation & Internship Drives",
+        "tasks": [
+          "DSA \u2014 Striver AtoZ sheet+CSES ; regular LeetCode, Codeforces.\n\nOS \u2014 OS Marathon By Love Babbar\n\n\nDBMS \u2014\u00a0DBMS One Shot By Love Babbar\n\n\nOOPs/C++ \u2014 Lear",
+          "Targeted Nexthop.ai on-campus"
+        ],
+        "leetcode_count": 220
+      },
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Offer Secured",
+        "tasks": [
+          "Selected at Nexthop.ai (To be known)",
+          "Documented placement experience on IRIS Gyan"
+        ],
+        "leetcode_count": 320
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Verified Placement Record (Nexthop.ai)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ],
+    "top_resources": [
+      {
+        "name": "Striver's A2Z DSA Sheet",
+        "link": "https://takeuforward.org"
+      },
+      {
+        "name": "CSES Problem Set",
+        "link": "https://cses.fi/problemset/"
+      }
+    ]
+  },
+  {
+    "id": "sr-iris-19",
+    "name": "Jovita Paul",
+    "college": "NIT Surathkal",
+    "branch": "Computer Science and Engineering",
+    "batch": 2026,
+    "placed_company": "Microsoft",
+    "role": "SDE",
+    "package_lpa": 35.0,
+    "cgpa": 8.7,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=JovitaPaul",
+    "verified_badge": true,
+    "quote": "Things mostly depend on your team and their requirements",
+    "milestones": [
+      {
+        "semester": 5,
+        "stage": "3rd Year - Sem 5",
+        "focus": "Preparation & Internship Drives",
+        "tasks": [
+          "Please refer to my internship gyan for further details: https://iris.nitk.ac.in/gyan/reviews/13078",
+          "Targeted Microsoft on-campus"
+        ],
+        "leetcode_count": 220
+      },
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Offer Secured",
+        "tasks": [
+          "Selected at Microsoft (TBD)",
+          "Documented placement experience on IRIS Gyan"
+        ],
+        "leetcode_count": 320
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Verified Placement Record (Microsoft)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ],
+    "top_resources": [
+      {
+        "name": "Striver's A2Z DSA Sheet",
+        "link": "https://takeuforward.org"
+      },
+      {
+        "name": "CSES Problem Set",
+        "link": "https://cses.fi/problemset/"
+      }
+    ]
+  },
+  {
+    "id": "sr-iris-20",
+    "name": "Annabathula Bhavya Sri",
+    "college": "NIT Surathkal",
+    "branch": "Computer Science and Engineering",
+    "batch": 2026,
+    "placed_company": "Microsoft",
+    "role": "SDE",
+    "package_lpa": 35.0,
+    "cgpa": 8.7,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=AnnabathulaBhavyaSri",
+    "verified_badge": true,
+    "quote": "Microsoft conducts conversion interviews either after the internship or towards the end of it. They can ask anything, but the questions are mostly related to your project, DSA or sometimes your team-related work.",
+    "milestones": [
+      {
+        "semester": 5,
+        "stage": "3rd Year - Sem 5",
+        "focus": "Preparation & Internship Drives",
+        "tasks": [
+          "I started preparing DSA for the conversion interviews only in the last week, but I\u2019d suggest not stopping DSA, as you may not have enough time towards",
+          "Targeted Microsoft on-campus"
+        ],
+        "leetcode_count": 220
+      },
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Offer Secured",
+        "tasks": [
+          "Selected at Microsoft (Hyderabad)",
+          "Documented placement experience on IRIS Gyan"
+        ],
+        "leetcode_count": 320
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Verified Placement Record (Microsoft)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ],
+    "top_resources": [
+      {
+        "name": "Striver's A2Z DSA Sheet",
+        "link": "https://takeuforward.org"
+      },
+      {
+        "name": "CSES Problem Set",
+        "link": "https://cses.fi/problemset/"
+      }
+    ]
+  },
+  {
+    "id": "sr-iris-21",
+    "name": "Purav J Nayak",
+    "college": "NIT Surathkal",
+    "branch": "Electronics and Communication Engineering",
+    "batch": 2026,
+    "placed_company": "DE Shaw",
+    "role": "Member Tech (SDE)",
+    "package_lpa": 35.0,
+    "cgpa": 8.7,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=PuravJNayak",
+    "verified_badge": true,
+    "quote": "These advices aren't for this particular company only but general tips to get PPO and make most out of your internship in general\n\nTake ownership, show your mentor and manager you can work even without them\nAsk for constant feedback and take it posit",
+    "milestones": [
+      {
+        "semester": 5,
+        "stage": "3rd Year - Sem 5",
+        "focus": "Preparation & Internship Drives",
+        "tasks": [
+          "If you want to know how to get an internship read\u00a0this :)\n\u00a0\nIf you want to know what to prep for internship, heres a few things you should know\n\nDe Sh",
+          "Targeted DE Shaw on-campus"
+        ],
+        "leetcode_count": 220
+      },
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Offer Secured",
+        "tasks": [
+          "Selected at DE Shaw (TBD (Hyderabad most likely))",
+          "Documented placement experience on IRIS Gyan"
+        ],
+        "leetcode_count": 320
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Verified Placement Record (DE Shaw)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ],
+    "top_resources": [
+      {
+        "name": "Striver's A2Z DSA Sheet",
+        "link": "https://takeuforward.org"
+      },
+      {
+        "name": "CSES Problem Set",
+        "link": "https://cses.fi/problemset/"
+      }
+    ]
+  },
+  {
+    "id": "sr-iris-22",
+    "name": "Sahil Mengji",
+    "college": "NIT Surathkal",
+    "branch": "Computer Science and Engineering",
+    "batch": 2026,
+    "placed_company": "GEP Solutions",
+    "role": "SDE",
+    "package_lpa": 22.0,
+    "cgpa": 8.7,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=SahilMengji",
+    "verified_badge": true,
+    "quote": "High chances of getting PPO , unless and until you don't mess up or don't do work .",
+    "milestones": [
+      {
+        "semester": 5,
+        "stage": "3rd Year - Sem 5",
+        "focus": "Preparation & Internship Drives",
+        "tasks": [
+          "Refer internship Gyan",
+          "Targeted GEP Solutions on-campus"
+        ],
+        "leetcode_count": 220
+      },
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Offer Secured",
+        "tasks": [
+          "Selected at GEP Solutions (Hyderabad)",
+          "Documented placement experience on IRIS Gyan"
+        ],
+        "leetcode_count": 320
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Verified Placement Record (GEP Solutions)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ],
+    "top_resources": [
+      {
+        "name": "Striver's A2Z DSA Sheet",
+        "link": "https://takeuforward.org"
+      },
+      {
+        "name": "CSES Problem Set",
+        "link": "https://cses.fi/problemset/"
+      }
+    ]
+  },
+  {
+    "id": "sr-iris-23",
+    "name": "Shanjiv A",
+    "college": "NIT Surathkal",
+    "branch": "Computer Science and Engineering",
+    "batch": 2026,
+    "placed_company": "Harness.io",
+    "role": "SDE",
+    "package_lpa": 22.0,
+    "cgpa": 8.7,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=ShanjivA",
+    "verified_badge": true,
+    "quote": "I would say for harness, it kind of depends on the interviewer on what they would wanna question you. It also depends on how much you put out. For example, some were asked 2 DSA questions and very little from resume. I was asked a bit more questions ",
+    "milestones": [
+      {
+        "semester": 5,
+        "stage": "3rd Year - Sem 5",
+        "focus": "Preparation & Internship Drives",
+        "tasks": [
+          "DSA from leetcode. Articles for system design, random ones from google. And youtube videos for other stuff.",
+          "Targeted Harness.io on-campus"
+        ],
+        "leetcode_count": 220
+      },
+      {
+        "semester": 7,
+        "stage": "4th Year - Sem 7",
+        "focus": "Offer Secured",
+        "tasks": [
+          "Selected at Harness.io (Bangalore)",
+          "Documented placement experience on IRIS Gyan"
+        ],
+        "leetcode_count": 320
+      }
+    ],
+    "verified_artifacts": [
+      {
+        "title": "IRIS NITK Verified Placement Record (Harness.io)",
+        "type": "iris_verified",
+        "verification_tier": "network_verified"
+      }
+    ],
+    "top_resources": [
+      {
+        "name": "Striver's A2Z DSA Sheet",
+        "link": "https://takeuforward.org"
+      },
+      {
+        "name": "CSES Problem Set",
+        "link": "https://cses.fi/problemset/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,273 @@
+[
+  {
+    "id": "roadmap-nitk-standard-sde",
+    "title": "NITK Standard SDE Roadmap (4-Semester Mastery)",
+    "description": "The battle-tested path followed by top NITK CSE/IT seniors placed at Tier-1 companies (Microsoft, Amazon, Google).",
+    "target_roles": ["SDE-1", "Backend Engineer", "Full-Stack Dev"],
+    "ideal_starting_sem": 2,
+    "total_estimated_hours": 420,
+    "phases": [
+      {
+        "phase_id": "phase_1",
+        "name": "Phase 1: DSA Foundations & Language Mastery",
+        "target_semester": 3,
+        "est_hours": 120,
+        "modules": [
+          {
+            "id": "mod_1",
+            "name": "C++ STL / Java Collections",
+            "hours": 20,
+            "tasks": ["Vectors, Iterators, Map, Unordered_map, Priority Queue", "Solve 25 basic implementation problems"],
+            "required_proof": "GitHub repo with clean solution templates"
+          },
+          {
+            "id": "mod_2",
+            "name": "Linear Data Structures & Two Pointers",
+            "hours": 40,
+            "tasks": ["Arrays, Sliding Window, Linked List reversal, Cycle detection", "Stacks & Monotonic Queue problems"],
+            "required_proof": "LeetCode 50 problems solved"
+          },
+          {
+            "id": "mod_3",
+            "name": "Trees & Binary Search Trees",
+            "hours": 60,
+            "tasks": ["Traversals (Inorder, Preorder, Postorder, Level order)", "LCA, Tree Diameter, Path Sum, Serialization"],
+            "required_proof": "LeetCode 40 tree problems solved"
+          }
+        ]
+      },
+      {
+        "phase_id": "phase_2",
+        "name": "Phase 2: Algorithms, Graphs & Dynamic Programming",
+        "target_semester": 4,
+        "est_hours": 140,
+        "modules": [
+          {
+            "id": "mod_4",
+            "name": "Graph Algorithms & BFS/DFS",
+            "hours": 50,
+            "tasks": ["Cycle detection (Directed & Undirected)", "Topological Sort (Kahn's algorithm)", "Dijkstra & Minimum Spanning Tree"],
+            "required_proof": "LeetCode 35 graph problems"
+          },
+          {
+            "id": "mod_5",
+            "name": "Dynamic Programming Patterns",
+            "hours": 60,
+            "tasks": ["1D DP (House Robber, Jump Game)", "2D/Grid DP (Unique Paths, Min Path Sum)", "Knapsack & Subsequences (LCS, LIS)"],
+            "required_proof": "LeetCode 45 DP problems"
+          },
+          {
+            "id": "mod_6",
+            "name": "Full-Stack Proof-of-Work Project",
+            "hours": 30,
+            "tasks": ["Build a full-stack web application with authentication, database, and deployed frontend/backend", "Write clean README and system architecture diagram"],
+            "required_proof": "Live Deployed URL + Public GitHub repository"
+          }
+        ]
+      },
+      {
+        "phase_id": "phase_3",
+        "name": "Phase 3: Core CS & System Design for NITK OAs",
+        "target_semester": 5,
+        "est_hours": 100,
+        "modules": [
+          {
+            "id": "mod_7",
+            "name": "Operating Systems (OS)",
+            "hours": 30,
+            "tasks": ["Processes vs Threads, CPU Scheduling", "Semaphores, Mutex, Deadlocks and Banker's algorithm", "Virtual memory, Paging & Page Replacement algorithms"],
+            "required_proof": "Notes + Mock OS Quiz completion"
+          },
+          {
+            "id": "mod_8",
+            "name": "DBMS & SQL",
+            "hours": 30,
+            "tasks": ["Relational schemas, Normalization (1NF, 2NF, 3NF, BCNF)", "Complex SQL queries (JOINs, GROUP BY, Window functions)", "Indexing, Transactions & ACID properties"],
+            "required_proof": "50 SQL problems solved on LeetCode/HackerRank"
+          },
+          {
+            "id": "mod_9",
+            "name": "Low-Level Design (LLD)",
+            "hours": 40,
+            "tasks": ["SOLID principles", "Factory, Singleton, Strategy, Observer design patterns", "Code Parking Lot, Snake & Ladder, or Splitwise in OOP"],
+            "required_proof": "GitHub repo containing runnable LLD design with UML diagram"
+          }
+        ]
+      },
+      {
+        "phase_id": "phase_4",
+        "name": "Phase 4: Company Mock Drives & Placement Sprint",
+        "target_semester": 5,
+        "est_hours": 60,
+        "modules": [
+          {
+            "id": "mod_10",
+            "name": "Company OA Sprints",
+            "hours": 30,
+            "tasks": ["Timed 90-min OA simulations on HackerRank/Codility", "Review past year NITK placement questions"],
+            "required_proof": "5 Mock OAs completed with >= 80% pass score"
+          },
+          {
+            "id": "mod_11",
+            "name": "Mock Interviews & Behavioral Prep",
+            "hours": 30,
+            "tasks": ["3 AI or Senior Mock Interviews with real company rubric", "Prepare 5 STAR stories for Amazon/Microsoft leadership rounds"],
+            "required_proof": "Recorded or transcribed mock interview log"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roadmap-nitk-fast-track-sde",
+    "title": "NITK Accelerated 3rd-Year Internship Sprint (16-Week Intensive)",
+    "description": "Tailored for 3rd-year students joining mid-journey with only 3–5 months before NITK on-campus internship drives begin in August.",
+    "target_roles": ["SDE Intern", "Product Intern"],
+    "ideal_starting_sem": 5,
+    "total_estimated_hours": 240,
+    "phases": [
+      {
+        "phase_id": "phase_fast_1",
+        "name": "Weeks 1–6: High-Yield DSA Sprint (Top 150)",
+        "target_semester": 5,
+        "est_hours": 100,
+        "modules": [
+          {
+            "id": "mod_f1",
+            "name": "Blind 75 & Striver Sheet Core Focus",
+            "hours": 70,
+            "tasks": ["Top 100 LeetCode Mediums covering Two Pointers, Trees, BFS/DFS, Priority Queue, Sliding Window"],
+            "required_proof": "LeetCode profile showing 100+ solved"
+          },
+          {
+            "id": "mod_f2",
+            "name": "High-Yield DP Patterns",
+            "hours": 30,
+            "tasks": ["0/1 Knapsack, Longest Common Subsequence, Coin Change"],
+            "required_proof": "20 DP problems solved"
+          }
+        ]
+      },
+      {
+        "phase_id": "phase_fast_2",
+        "name": "Weeks 7–12: High-Frequency Core CS & Project Polish",
+        "target_semester": 5,
+        "est_hours": 80,
+        "modules": [
+          {
+            "id": "mod_f3",
+            "name": "OS & DBMS Most Asked 100 Questions",
+            "hours": 40,
+            "tasks": ["Virtual memory, deadlocks, scheduling, ACID, indexing, complex joins"],
+            "required_proof": "Self-assessment checklist verified"
+          },
+          {
+            "id": "mod_f4",
+            "name": "Portfolio Project Deployment & Resume Bullets",
+            "hours": 40,
+            "tasks": ["Ensure 1 solid full-stack project is live and deployed", "Format resume to standard NITK placement cell template"],
+            "required_proof": "Deployed URL + Reviewed PDF Resume"
+          }
+        ]
+      },
+      {
+        "phase_id": "phase_fast_3",
+        "name": "Weeks 13–16: Daily OA Simulations & Mock Interviews",
+        "target_semester": 5,
+        "est_hours": 60,
+        "modules": [
+          {
+            "id": "mod_f5",
+            "name": "Company-Specific Mock Drills",
+            "hours": 60,
+            "tasks": ["Microsoft, Amazon, Oracle, Wells Fargo mock interview rounds", "Behavioral STAR preparation"],
+            "required_proof": "3 Completed Rukie AI Mock Interviews"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roadmap-nitk-mech-ece-pivot",
+    "title": "NITK Non-Circuital / ECE Pivot to SDE",
+    "description": "Designed for Mechanical, Chemical, Mining, or ECE students at NITK balancing heavy core lab schedules with SDE placement prep.",
+    "target_roles": ["SDE-1", "Software Engineer"],
+    "ideal_starting_sem": 3,
+    "total_estimated_hours": 360,
+    "phases": [
+      {
+        "phase_id": "phase_p1",
+        "name": "Phase 1: CS Foundation bridging",
+        "target_semester": 3,
+        "est_hours": 90,
+        "modules": [
+          {
+            "id": "mod_p1",
+            "name": "C++ OOP & Memory Internals",
+            "hours": 40,
+            "tasks": ["Pointers, references, memory allocation, copy constructors, virtual functions"],
+            "required_proof": "GitHub repo with C++ OOP examples"
+          },
+          {
+            "id": "mod_p2",
+            "name": "DSA Fundamentals (Basic to Intermediate)",
+            "hours": 50,
+            "tasks": ["Arrays, Strings, LinkedList, Stack, Queue, Binary Search"],
+            "required_proof": "75 LeetCode problems"
+          }
+        ]
+      },
+      {
+        "phase_id": "phase_p2",
+        "name": "Phase 2: CS Subjects Self-Study (The Non-CS Bridge)",
+        "target_semester": 4,
+        "est_hours": 120,
+        "modules": [
+          {
+            "id": "mod_p3",
+            "name": "Operating Systems & Networking Essentials",
+            "hours": 50,
+            "tasks": ["Gate Smashers OS playlist, Process Synchronization, TCP/IP vs UDP, DNS, HTTP"],
+            "required_proof": "Core CS Revision Document"
+          },
+          {
+            "id": "mod_p4",
+            "name": "Database Management & SQL",
+            "hours": 40,
+            "tasks": ["PostgreSQL/MySQL queries, Normalization, Indexing"],
+            "required_proof": "LeetCode SQL 50 badge"
+          },
+          {
+            "id": "mod_p5",
+            "name": "Full-Stack or Systems Project",
+            "hours": 30,
+            "tasks": ["Build something non-trivial (e.g. C++ Web Server or React + Node API)"],
+            "required_proof": "Live GitHub repository with architecture diagram"
+          }
+        ]
+      },
+      {
+        "phase_id": "phase_p3",
+        "name": "Phase 3: Placement Readiness & Open Eligibility Companies",
+        "target_semester": 5,
+        "est_hours": 150,
+        "modules": [
+          {
+            "id": "mod_p6",
+            "name": "Trees, Graphs & Dynamic Programming",
+            "hours": 90,
+            "tasks": ["NeetCode 150 sheet completion"],
+            "required_proof": "180+ problems on LeetCode"
+          },
+          {
+            "id": "mod_p7",
+            "name": "Targeting Branch-Agnostic NITK Recruiters",
+            "hours": 60,
+            "tasks": ["Target Amazon, Oracle, Wells Fargo, Goldman Sachs, and startups", "Rukie Company Mock Interviews"],
+            "required_proof": "Offer letter or 3 mock interview completions"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+
+        Rohit Verma
+        Email: rohit.verma@nitk.edu | Phone: +91 9876543210
+        Education:
+        B.Tech in Computer Science and Engineering, National Institute of Technology Karnataka (NITK) Surathkal
+        CGPA: 8.65 / 10.0 (Graduation: 2026)
+
+        Technical Skills:
+        Languages: C++, Python, JavaScript, SQL
+        Frameworks & Tools: React, Node.js, Express, Git, Docker
+        Core: Data Structures & Algorithms, Object-Oriented Programming, Operating Systems, DBMS
+
+        Claims & Achievements:
+        - Solved 350+ LeetCode problems across Graphs and Dynamic Programming
+        - Architected large-scale distributed microservices handling 100k requests/min
+        - Built deep learning neural network for medical image segmentation
+
+        Projects:
+        - Distributed Key-Value Store: Built in C++ using Raft consensus protocol. GitHub: https://github.com/rohit/raft-kv
+        - AlgoViz: Interactive algorithm visualizer deployed on web. Live: https://algoviz-demo.vercel.app
+        

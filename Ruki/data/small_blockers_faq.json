@@ -1,0 +1,37 @@
+[
+  {
+    "id": "blocker-01",
+    "keywords": ["merge conflict", "git", "conflict won't go away", "both modified", "git status conflict"],
+    "title": "Git Merge Conflict resolution",
+    "summary": "Fix git merge conflict and finish the merge cleanly.",
+    "solution_markdown": "### How to resolve a Git merge conflict cleanly:\n\n1. **Check which files conflict**:\n   ```bash\n   git status\n   ```\n   Look under `Unmerged paths:` (e.g. `both modified: src/App.js`).\n\n2. **Open the conflicting file** in VS Code. You will see markers:\n   ```text\n   <<<<<<< HEAD (Current Change)\n   your local code\n   =======\n   incoming branch code\n   >>>>>>> incoming-branch (Incoming Change)\n   ```\n3. Click **'Accept Current Change'**, **'Accept Incoming Change'**, or manually edit the code to keep both.\n4. **Delete the marker lines** (`<<<<<<<`, `=======`, `>>>>>>>`).\n5. **Stage and commit the resolved files**:\n   ```bash\n   git add .\n   git commit -m \"Fix merge conflict in App.js\"\n   ```\n   *(If in a rebase: use `git rebase --continue`)*."
+  },
+  {
+    "id": "blocker-02",
+    "keywords": ["cors", "cors error", "access-control-allow-origin", "blocked by cors policy", "express cors"],
+    "title": "API returns CORS Error (Express / Node.js + React/Vite)",
+    "summary": "Allow requests between frontend (e.g., localhost:5173 / localhost:3000) and backend (localhost:5000).",
+    "solution_markdown": "### How to solve Express CORS in 60 seconds:\n\n1. In your backend terminal, install `cors`:\n   ```bash\n   npm install cors\n   ```\n2. In your main server file (e.g., `server.js` or `index.js`), import and mount the middleware **before** any route definitions:\n   ```javascript\n   const express = require('express');\n   const cors = require('cors');\n   const app = express();\n\n   // Enable CORS for your frontend client URL\n   app.use(cors({\n     origin: ['http://localhost:5173', 'http://localhost:3000'],\n     credentials: true\n   }));\n\n   app.use(express.json());\n   // ... then your routes (app.use('/api', ...))\n   ```\n3. Restart your Node/Express server (`npm run dev` or `nodemon server.js`)."
+  },
+  {
+    "id": "blocker-03",
+    "keywords": ["segmentation fault", "segfault", "core dumped", "null pointer", "tree segfault", "c++"],
+    "title": "C++ Segmentation Fault (Null Pointer / Out of Bounds in Trees/Graphs)",
+    "summary": "Debug and fix memory access violations in C++ DSA questions.",
+    "solution_markdown": "### Common causes & fixes for C++ Segfault:\n\n1. **Dereferencing `nullptr` in Trees / Linked Lists**:\n   - *Bug*: Accessing `root->left->val` without verifying `root->left != nullptr`.\n   - *Fix*: Always add base conditions first:\n     ```cpp\n     if (!root) return;\n     // Or safe access\n     if (root->left) { ... }\n     ```\n2. **Infinite Recursion (Stack Overflow)**:\n   - *Check*: Did you forget the base case, or does your visited set fail to mark nodes in cyclical graphs?\n   - *Fix*: Add `visited[u] = true;` before traversing neighbors.\n3. **Quick Compile Flag to Print Exact Line of Crash**:\n   Compile with AddressSanitizer in GCC/Clang:\n   ```bash\n   g++ -fsanitize=address -g solution.cpp -o solution\n   ./solution\n   ```\n   It will print the exact line number where the invalid read occurred!"
+  },
+  {
+    "id": "blocker-04",
+    "keywords": ["express structure", "how do i structure my first express app", "express folder structure", "node project structure"],
+    "title": "Clean Production Folder Structure for Express.js API",
+    "summary": "Standard MVC pattern for backend apps that impressed interviewers.",
+    "solution_markdown": "### Recommended Express Architecture:\n```text\nbackend/\n├── src/\n│   ├── controllers/      # Business logic (e.g., authController.js)\n│   ├── models/           # Mongoose schemas / Prisma models (User.js)\n│   ├── routes/           # Express router endpoints (authRoutes.js)\n│   ├── middlewares/      # Auth JWT verify, error handling\n│   ├── config/           # Database connection (db.js)\n│   └── app.js            # App setup & middleware mounting\n├── server.js             # Entrypoint (app.listen)\n├── .env                  # Secrets\n└── package.json\n```\nKeep routes thin (`router.post('/login', authController.login);`) and put the actual request processing in the controller."
+  },
+  {
+    "id": "blocker-05",
+    "keywords": ["docker port", "docker container not reachable", "connection refused localhost docker", "docker port forward"],
+    "title": "Docker container running but localhost connection refused",
+    "summary": "Expose and bind host ports properly to the container.",
+    "solution_markdown": "### Fix Docker Connection Refused on Localhost:\n\n1. **Publish the port** using `-p <HOST_PORT>:<CONTAINER_PORT>`:\n   ```bash\n   docker run -p 5000:5000 my-app-image\n   ```\n2. **Listen on `0.0.0.0` inside your app, NOT `127.0.0.1`**:\n   Inside a Docker container, `127.0.0.1` is loopback to the container itself. In Node.js / Express:\n   ```javascript\n   app.listen(5000, '0.0.0.0', () => console.log('Listening on 0.0.0.0:5000'));\n   ```\n   In Flask/Python:\n   ```python\n   app.run(host='0.0.0.0', port=5000)\n   ```"
+  }
+]

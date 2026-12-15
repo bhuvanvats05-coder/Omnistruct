@@ -1,0 +1,24 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data extraction working files (not needed in production)
+data extraction/Placements*
+data extraction/*.har
+data extraction/iris_reviews_full.json
+data extraction/parsed_iris_data.json
+
